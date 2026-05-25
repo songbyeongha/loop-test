@@ -1,0 +1,28 @@
+{
+  "schedules": [
+    {
+      "id": "daily-report",
+      "skill": "schedule-daily-report",
+      "name": "Daily Work Report",
+      "description": "Generate daily work summary report at 9:00 AM",
+      "time": "09:00",
+      "timezone": "Asia/Seoul",
+      "enabled": true,
+      "lastRun": null,
+      "nextRun": null,
+      "frequency": "daily"
+    }
+  ],
+  "logs": {
+    "directory": ".claude/logs",
+    "retentionDays": 30,
+    "maxFileSize": "100MB",
+    "sampleFile": "../sample-activity.log"
+  },
+  "metadata": {
+    "version": "1.0",
+    "createdAt": "2026-05-25T00:00:00Z",
+    "lastModified": "2026-05-25T00:00:00Z",
+    "author": "claude-code"
+  }
+}

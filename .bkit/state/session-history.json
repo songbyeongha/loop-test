@@ -1,0 +1,50 @@
+[
+  {
+    "sessionId": "59d4623a-c7b4-44bb-9563-4dc85472e1ef",
+    "reason": "logout",
+    "endedAt": "2026-05-25T07:55:01.135Z",
+    "feature": null,
+    "phase": null,
+    "progress": null
+  },
+  {
+    "sessionId": "aaa18b79-0604-40d9-94ea-3f712360992c",
+    "reason": "other",
+    "endedAt": "2026-05-25T07:55:42.244Z",
+    "feature": null,
+    "phase": null,
+    "progress": null
+  },
+  {
+    "sessionId": "59d4623a-c7b4-44bb-9563-4dc85472e1ef",
+    "reason": "other",
+    "endedAt": "2026-05-25T09:08:51.573Z",
+    "feature": null,
+    "phase": null,
+    "progress": null
+  },
+  {
+    "sessionId": "70738ae1-8a2c-48ca-b76d-0c34022bdfc5",
+    "reason": "clear",
+    "endedAt": "2026-05-25T09:20:59.278Z",
+    "feature": null,
+    "phase": null,
+    "progress": null
+  },
+  {
+    "sessionId": "2d79a4f1-8916-486f-8598-ea2baf20fece",
+    "reason": "clear",
+    "endedAt": "2026-05-25T10:09:51.375Z",
+    "feature": null,
+    "phase": null,
+    "progress": null
+  },
+  {
+    "sessionId": "99e62be0-8185-4e51-a07b-e1dd2fc1d2c1",
+    "reason": "logout",
+    "endedAt": "2026-05-25T12:19:44.893Z",
+    "feature": null,
+    "phase": null,
+    "progress": null
+  }
+]

@@ -1,0 +1,1050 @@
+﻿[2026-05-25 10:37:54] [DEBUG] [worker] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-25 10:38:54] [ERROR] [monitor] [INFO] 애플리케이션 시작 완료
+[2026-05-25 10:39:54] [WARNING] [cache] [INFO] 캐시 초기화
+[2026-05-25 10:40:54] [ERROR] [scheduler] [INFO] 대기 중...
+[2026-05-25 10:41:54] [WARNING] [api] [DEBUG] 메모리 사용량: 256MB
+[2026-05-25 10:42:54] [INFO] [scheduler] [DEBUG] 정기 작업 등록: 매일 자정 백업
+[2026-05-25 10:43:54] [DEBUG] [cache] [WARNING] API 응답 시간 지연 감지 (2500ms)
+[2026-05-25 10:44:54] [ERROR] [api] [INFO] Redis 캐시 준비 완료
+[2026-05-25 10:45:54] [ERROR] [auth] [INFO] 대기 중...
+[2026-05-25 10:46:54] [WARNING] [monitor] [DEBUG] JWT 토큰 검증 활성화
+[2026-05-25 10:47:54] [INFO] [database] [WARNING] 메모리 사용량 65%
+[2026-05-25 10:48:54] [ERROR] [cache] [DEBUG] Express 미들웨어 로드
+[2026-05-25 10:49:54] [ERROR] [api] [DEBUG] 요청 수신: GET /api/users
+[2026-05-25 10:50:54] [INFO] [scheduler] [INFO] 라우터 등록: /api/users
+[2026-05-25 10:51:54] [INFO] [worker] [DEBUG] 연결 문자열: postgresql://localhost:5432/app_db
+[2026-05-25 10:52:54] [INFO] [api] [WARNING] 메모리 사용량 65%
+[2026-05-25 10:53:54] [DEBUG] [database] [INFO] 사용자 1000명 로드 완료
+[2026-05-25 10:54:54] [ERROR] [monitor] [DEBUG] 웹 서버 포트 3000 바인딩
+[2026-05-25 10:55:54] [WARNING] [api] [INFO] 데이터베이스 연결 성공
+[2026-05-25 10:56:54] [DEBUG] [auth] [INFO] 데이터베이스 연결 성공
+[2026-05-25 10:57:54] [ERROR] [worker] [INFO] 캐시 초기화
+[2026-05-25 10:58:54] [ERROR] [database] [INFO] 웹 서버 시작
+[2026-05-25 10:59:54] [WARNING] [api] [INFO] 대기 중...
+[2026-05-25 11:00:54] [ERROR] [api] [DEBUG] 설정 로드: config.json
+[2026-05-25 11:01:54] [ERROR] [api] [INFO] 애플리케이션 시작 완료
+[2026-05-25 11:02:54] [DEBUG] [api] [DEBUG] JWT 토큰 검증 활성화
+[2026-05-25 11:03:54] [ERROR] [monitor] [DEBUG] Redis 연결 확인
+[2026-05-25 11:04:54] [ERROR] [scheduler] [INFO] 캐시 초기화
+[2026-05-25 11:05:54] [INFO] [api] [INFO] 캐시 초기화
+[2026-05-25 11:06:54] [ERROR] [auth] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-25 11:07:54] [ERROR] [api] [INFO] 라우터 등록: /api/users
+[2026-05-25 11:08:54] [INFO] [api] [INFO] 시스템 시작
+[2026-05-25 11:09:54] [ERROR] [database] [INFO] 웹 서버 시작
+[2026-05-25 11:10:54] [DEBUG] [cache] [INFO] 시스템 시작
+[2026-05-25 11:11:54] [INFO] [worker] [INFO] 데이터베이스 연결
+[2026-05-25 11:12:54] [DEBUG] [monitor] [INFO] Redis 캐시 준비 완료
+[2026-05-25 11:13:54] [WARNING] [scheduler] [INFO] 데이터베이스 연결
+[2026-05-25 11:14:54] [ERROR] [monitor] [INFO] 대기 중...
+[2026-05-25 11:15:54] [ERROR] [auth] [WARNING] API 응답 시간 지연 감지 (2500ms)
+[2026-05-25 11:16:54] [ERROR] [monitor] [INFO] 대기 중...
+[2026-05-25 11:17:54] [DEBUG] [worker] [INFO] 사용자 1000명 로드 완료
+[2026-05-25 11:18:54] [DEBUG] [api] [DEBUG] 쿼리 실행: SELECT * FROM users LIMIT 100
+[2026-05-25 11:19:54] [ERROR] [api] [DEBUG] JWT 토큰 검증 활성화
+[2026-05-25 11:20:54] [WARNING] [auth] [INFO] 대기 중...
+[2026-05-25 11:21:54] [INFO] [cache] [INFO] 사용자 1000명 로드 완료
+[2026-05-25 11:22:54] [ERROR] [monitor] [WARNING] 메모리 사용량 65%
+[2026-05-25 11:23:54] [INFO] [database] [INFO] 애플리케이션 시작 완료
+[2026-05-25 11:24:54] [WARNING] [database] [INFO] 모니터링 시스템 시작
+[2026-05-25 11:25:54] [WARNING] [worker] [DEBUG] 정기 작업 등록: 매일 자정 백업
+[2026-05-25 11:26:54] [WARNING] [api] [INFO] 라우터 등록: /api/posts
+[2026-05-25 11:27:54] [ERROR] [cache] [INFO] 사용자 1000명 로드 완료
+[2026-05-25 11:28:54] [WARNING] [auth] [DEBUG] 정기 작업 등록: 매시간 리포트 생성
+[2026-05-25 11:29:54] [ERROR] [monitor] [DEBUG] 설정 로드: config.json
+[2026-05-25 11:30:54] [DEBUG] [api] [DEBUG] JWT 토큰 검증 활성화
+[2026-05-25 11:31:54] [WARNING] [scheduler] [INFO] 시스템 시작
+[2026-05-25 11:32:54] [ERROR] [database] [INFO] 웹 서버 시작
+[2026-05-25 11:33:54] [WARNING] [scheduler] [INFO] 웹 서버 시작
+[2026-05-25 11:34:54] [WARNING] [storage] [INFO] 시스템 시작
+[2026-05-25 11:35:54] [ERROR] [auth] [INFO] 캐시 초기화
+[2026-05-25 11:36:54] [WARNING] [monitor] [DEBUG] Express 미들웨어 로드
+[2026-05-25 11:37:54] [INFO] [cache] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-25 11:38:54] [DEBUG] [monitor] [INFO] 캐시 초기화
+[2026-05-25 11:39:54] [INFO] [scheduler] [INFO] 시스템 시작
+[2026-05-25 11:40:54] [INFO] [storage] [INFO] 캐시 초기화
+[2026-05-25 11:41:54] [WARNING] [scheduler] [DEBUG] JWT 토큰 검증 활성화
+[2026-05-25 11:42:54] [WARNING] [storage] [INFO] 인증 모듈 로드
+[2026-05-25 11:43:54] [WARNING] [monitor] [DEBUG] Redis 연결 확인
+[2026-05-25 11:44:54] [WARNING] [scheduler] [DEBUG] 설정 로드: config.json
+[2026-05-25 11:45:54] [INFO] [auth] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-25 11:46:54] [WARNING] [api] [DEBUG] 웹 서버 포트 3000 바인딩
+[2026-05-25 11:47:54] [INFO] [worker] [DEBUG] 쿼리 실행: SELECT * FROM users LIMIT 100
+[2026-05-25 11:48:54] [DEBUG] [cache] [DEBUG] Express 미들웨어 로드
+[2026-05-25 11:49:54] [ERROR] [scheduler] [INFO] 라우터 등록: /api/users
+[2026-05-25 11:50:54] [ERROR] [storage] [INFO] 모니터링 시스템 시작
+[2026-05-25 11:51:54] [ERROR] [cache] [INFO] 인증 모듈 로드
+[2026-05-25 11:52:54] [DEBUG] [worker] [DEBUG] 요청 수신: GET /api/users
+[2026-05-25 11:53:54] [INFO] [monitor] [WARNING] 메모리 사용량 65%
+[2026-05-25 11:54:54] [ERROR] [api] [DEBUG] Redis 연결 확인
+[2026-05-25 11:55:54] [ERROR] [storage] [DEBUG] 메모리 사용량: 256MB
+[2026-05-25 11:56:54] [INFO] [cache] [INFO] 데이터베이스 연결
+[2026-05-25 11:57:54] [ERROR] [database] [DEBUG] 메모리 사용량: 256MB
+[2026-05-25 11:58:54] [DEBUG] [auth] [INFO] 데이터베이스 연결
+[2026-05-25 11:59:54] [INFO] [auth] [INFO] Redis 캐시 준비 완료
+[2026-05-25 12:00:54] [DEBUG] [auth] [DEBUG] 정기 작업 등록: 매일 자정 백업
+[2026-05-25 12:01:54] [INFO] [api] [DEBUG] 요청 수신: GET /api/users
+[2026-05-25 12:02:54] [WARNING] [auth] [INFO] 대기 중...
+[2026-05-25 12:03:54] [INFO] [worker] [INFO] 인증 모듈 로드
+[2026-05-25 12:04:54] [WARNING] [api] [INFO] 캐시 초기화
+[2026-05-25 12:05:54] [INFO] [scheduler] [DEBUG] 쿼리 실행: SELECT * FROM users LIMIT 100
+[2026-05-25 12:06:54] [DEBUG] [storage] [WARNING] 메모리 사용량 65%
+[2026-05-25 12:07:54] [ERROR] [cache] [INFO] 캐시 초기화
+[2026-05-25 12:08:54] [INFO] [auth] [DEBUG] 요청 수신: GET /api/users
+[2026-05-25 12:09:54] [DEBUG] [auth] [DEBUG] 메모리 사용량: 256MB
+[2026-05-25 12:10:54] [INFO] [cache] [INFO] 애플리케이션 시작 완료
+[2026-05-25 12:11:54] [ERROR] [cache] [INFO] 사용자 1000명 로드 완료
+[2026-05-25 12:12:54] [ERROR] [api] [INFO] 데이터베이스 연결
+[2026-05-25 12:13:54] [INFO] [storage] [DEBUG] 연결 문자열: postgresql://localhost:5432/app_db
+[2026-05-25 12:14:54] [INFO] [cache] [DEBUG] 요청 로깅 미들웨어 활성화
+[2026-05-25 12:15:54] [WARNING] [api] [DEBUG] 웹 서버 포트 3000 바인딩
+[2026-05-25 12:16:54] [DEBUG] [auth] [INFO] 캐시 초기화
+[2026-05-25 12:17:54] [DEBUG] [database] [DEBUG] Express 미들웨어 로드
+[2026-05-25 12:18:54] [WARNING] [worker] [INFO] 라우터 등록: /api/users
+[2026-05-25 12:19:54] [WARNING] [storage] [DEBUG] 쿼리 실행: SELECT * FROM users LIMIT 100
+[2026-05-25 12:20:54] [DEBUG] [scheduler] [DEBUG] 정기 작업 등록: 매일 자정 백업
+[2026-05-25 12:21:54] [WARNING] [auth] [DEBUG] 설정 로드: config.json
+[2026-05-25 12:22:54] [WARNING] [scheduler] [INFO] 라우터 등록: /api/posts
+[2026-05-25 12:23:54] [WARNING] [api] [INFO] 웹 서버 시작
+[2026-05-25 12:24:54] [INFO] [auth] [DEBUG] 정기 작업 등록: 매일 자정 백업
+[2026-05-25 12:25:54] [INFO] [auth] [DEBUG] 요청 로깅 미들웨어 활성화
+[2026-05-25 12:26:54] [INFO] [auth] [DEBUG] 설정 로드: config.json
+[2026-05-25 12:27:54] [DEBUG] [scheduler] [DEBUG] 요청 수신: GET /api/users
+[2026-05-25 12:28:54] [INFO] [scheduler] [WARNING] API 응답 시간 지연 감지 (2500ms)
+[2026-05-25 12:29:54] [WARNING] [auth] [INFO] 시스템 시작
+[2026-05-25 12:30:54] [ERROR] [auth] [INFO] 사용자 1000명 로드 완료
+[2026-05-25 12:31:54] [WARNING] [worker] [DEBUG] 정기 작업 등록: 매일 자정 백업
+[2026-05-25 12:32:54] [INFO] [api] [INFO] 웹 서버 시작
+[2026-05-25 12:33:54] [ERROR] [worker] [INFO] 애플리케이션 시작 완료
+[2026-05-25 12:34:54] [ERROR] [monitor] [DEBUG] 정기 작업 등록: 매시간 리포트 생성
+[2026-05-25 12:35:54] [INFO] [cache] [DEBUG] 쿼리 실행: SELECT * FROM users LIMIT 100
+[2026-05-25 12:36:54] [INFO] [api] [DEBUG] Redis 연결 확인
+[2026-05-25 12:37:54] [INFO] [monitor] [DEBUG] 연결 문자열: postgresql://localhost:5432/app_db
+[2026-05-25 12:38:54] [DEBUG] [scheduler] [DEBUG] 연결 문자열: postgresql://localhost:5432/app_db
+[2026-05-25 12:39:54] [ERROR] [scheduler] [DEBUG] Express 미들웨어 로드
+[2026-05-25 12:40:54] [INFO] [cache] [INFO] 인증 모듈 로드
+[2026-05-25 12:41:54] [INFO] [auth] [WARNING] API 응답 시간 지연 감지 (2500ms)
+[2026-05-25 12:42:54] [INFO] [database] [INFO] 사용자 1000명 로드 완료
+[2026-05-25 12:43:54] [DEBUG] [database] [INFO] 사용자 1000명 로드 완료
+[2026-05-25 12:44:54] [INFO] [monitor] [DEBUG] 정기 작업 등록: 매시간 리포트 생성
+[2026-05-25 12:45:54] [ERROR] [database] [INFO] 캐시 초기화
+[2026-05-25 12:46:54] [INFO] [worker] [INFO] 애플리케이션 시작 완료
+[2026-05-25 12:47:54] [DEBUG] [database] [INFO] 모니터링 시스템 시작
+[2026-05-25 12:48:54] [ERROR] [cache] [DEBUG] Redis 연결 확인
+[2026-05-25 12:49:54] [INFO] [api] [INFO] 데이터베이스 연결
+[2026-05-25 12:50:54] [WARNING] [storage] [WARNING] 메모리 사용량 65%
+[2026-05-25 12:51:54] [DEBUG] [api] [INFO] 시스템 시작
+[2026-05-25 12:52:54] [DEBUG] [cache] [INFO] Redis 캐시 준비 완료
+[2026-05-25 12:53:54] [ERROR] [monitor] [INFO] 데이터베이스 연결 성공
+[2026-05-25 12:54:54] [INFO] [monitor] [DEBUG] 요청 로깅 미들웨어 활성화
+[2026-05-25 12:55:54] [WARNING] [storage] [DEBUG] 쿼리 실행: SELECT * FROM users LIMIT 100
+[2026-05-25 12:56:54] [INFO] [cache] [DEBUG] 설정 로드: config.json
+[2026-05-25 12:57:54] [INFO] [api] [DEBUG] Express 미들웨어 로드
+[2026-05-25 12:58:54] [ERROR] [storage] [DEBUG] 정기 작업 등록: 매시간 리포트 생성
+[2026-05-25 12:59:54] [INFO] [api] [INFO] 스케줄러 시작
+[2026-05-25 13:00:54] [WARNING] [database] [INFO] 라우터 등록: /api/comments
+[2026-05-25 13:01:54] [INFO] [cache] [DEBUG] 정기 작업 등록: 매시간 리포트 생성
+[2026-05-25 13:02:54] [WARNING] [storage] [INFO] 데이터베이스 연결 성공
+[2026-05-25 13:03:54] [ERROR] [scheduler] [DEBUG] JWT 토큰 검증 활성화
+[2026-05-25 13:04:54] [DEBUG] [cache] [INFO] 사용자 1000명 로드 완료
+[2026-05-25 13:05:54] [WARNING] [database] [DEBUG] 정기 작업 등록: 매시간 리포트 생성
+[2026-05-25 13:06:54] [ERROR] [monitor] [DEBUG] Express 미들웨어 로드
+[2026-05-25 13:07:54] [INFO] [auth] [DEBUG] Express 미들웨어 로드
+[2026-05-25 13:08:54] [DEBUG] [cache] [INFO] 애플리케이션 시작 완료
+[2026-05-25 13:09:54] [DEBUG] [api] [DEBUG] 요청 수신: GET /api/users
+[2026-05-25 13:10:54] [INFO] [monitor] [INFO] 데이터베이스 연결
+[2026-05-25 13:11:54] [INFO] [database] [INFO] Redis 캐시 준비 완료
+[2026-05-25 13:12:54] [ERROR] [auth] [WARNING] 메모리 사용량 65%
+[2026-05-25 13:13:54] [ERROR] [auth] [INFO] 시스템 시작
+[2026-05-25 13:14:54] [WARNING] [cache] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-25 13:15:54] [INFO] [monitor] [INFO] 웹 서버 시작
+[2026-05-25 13:16:54] [ERROR] [monitor] [DEBUG] 요청 수신: GET /api/users
+[2026-05-25 13:17:54] [WARNING] [scheduler] [INFO] 사용자 1000명 로드 완료
+[2026-05-25 13:18:54] [INFO] [storage] [DEBUG] 정기 작업 등록: 매일 자정 백업
+[2026-05-25 13:19:54] [ERROR] [worker] [INFO] 라우터 등록: /api/comments
+[2026-05-25 13:20:54] [DEBUG] [monitor] [INFO] 웹 서버 시작
+[2026-05-25 13:21:54] [ERROR] [monitor] [INFO] 캐시 초기화
+[2026-05-25 13:22:54] [WARNING] [monitor] [INFO] 애플리케이션 시작 완료
+[2026-05-25 13:23:54] [INFO] [worker] [INFO] 라우터 등록: /api/comments
+[2026-05-25 13:24:54] [WARNING] [database] [DEBUG] 웹 서버 포트 3000 바인딩
+[2026-05-25 13:25:54] [INFO] [worker] [WARNING] 메모리 사용량 65%
+[2026-05-25 13:26:54] [DEBUG] [scheduler] [INFO] 캐시 초기화
+[2026-05-25 13:27:54] [DEBUG] [api] [DEBUG] 쿼리 실행: SELECT * FROM users LIMIT 100
+[2026-05-25 13:28:54] [ERROR] [cache] [DEBUG] 정기 작업 등록: 매일 자정 백업
+[2026-05-25 13:29:54] [INFO] [monitor] [INFO] 모니터링 시스템 시작
+[2026-05-25 13:30:54] [WARNING] [cache] [INFO] 대기 중...
+[2026-05-25 13:31:54] [WARNING] [auth] [DEBUG] Express 미들웨어 로드
+[2026-05-25 13:32:54] [INFO] [storage] [INFO] 시스템 시작
+[2026-05-25 13:33:54] [WARNING] [monitor] [DEBUG] Redis 연결 확인
+[2026-05-25 13:34:54] [INFO] [auth] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-25 13:35:54] [WARNING] [monitor] [INFO] 데이터베이스 연결 성공
+[2026-05-25 13:36:54] [ERROR] [monitor] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-25 13:37:54] [INFO] [worker] [INFO] 캐시 초기화
+[2026-05-25 13:38:54] [WARNING] [storage] [DEBUG] 요청 수신: GET /api/users
+[2026-05-25 13:39:54] [DEBUG] [scheduler] [INFO] 모니터링 시스템 시작
+[2026-05-25 13:40:54] [DEBUG] [monitor] [INFO] 인증 모듈 로드
+[2026-05-25 13:41:54] [ERROR] [auth] [DEBUG] 설정 로드: config.json
+[2026-05-25 13:42:54] [WARNING] [auth] [INFO] 사용자 1000명 로드 완료
+[2026-05-25 13:43:54] [DEBUG] [worker] [DEBUG] 메모리 사용량: 256MB
+[2026-05-25 13:44:54] [WARNING] [cache] [INFO] 애플리케이션 시작 완료
+[2026-05-25 13:45:54] [DEBUG] [auth] [DEBUG] 정기 작업 등록: 매일 자정 백업
+[2026-05-25 13:46:54] [INFO] [storage] [INFO] 대기 중...
+[2026-05-25 13:47:54] [INFO] [database] [INFO] 사용자 1000명 로드 완료
+[2026-05-25 13:48:54] [ERROR] [database] [DEBUG] 요청 로깅 미들웨어 활성화
+[2026-05-25 13:49:54] [WARNING] [worker] [DEBUG] 정기 작업 등록: 매시간 리포트 생성
+[2026-05-25 13:50:54] [ERROR] [database] [DEBUG] 메모리 사용량: 256MB
+[2026-05-25 13:51:54] [DEBUG] [scheduler] [INFO] 캐시 초기화
+[2026-05-25 13:52:54] [DEBUG] [monitor] [DEBUG] 쿼리 실행: SELECT * FROM users LIMIT 100
+[2026-05-25 13:53:54] [INFO] [cache] [DEBUG] 정기 작업 등록: 매시간 리포트 생성
+[2026-05-25 13:54:54] [WARNING] [auth] [INFO] 데이터베이스 연결 성공
+[2026-05-25 13:55:54] [WARNING] [storage] [DEBUG] 설정 로드: config.json
+[2026-05-25 13:56:54] [WARNING] [auth] [DEBUG] 요청 로깅 미들웨어 활성화
+[2026-05-25 13:57:54] [INFO] [scheduler] [DEBUG] 웹 서버 포트 3000 바인딩
+[2026-05-25 13:58:54] [DEBUG] [cache] [DEBUG] 정기 작업 등록: 매시간 리포트 생성
+[2026-05-25 13:59:54] [DEBUG] [database] [INFO] 라우터 등록: /api/posts
+[2026-05-25 14:00:54] [ERROR] [database] [DEBUG] 메모리 사용량: 256MB
+[2026-05-25 14:01:54] [INFO] [monitor] [DEBUG] JWT 토큰 검증 활성화
+[2026-05-25 14:02:54] [DEBUG] [storage] [INFO] 라우터 등록: /api/comments
+[2026-05-25 14:03:54] [DEBUG] [storage] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-25 14:04:54] [INFO] [storage] [DEBUG] JWT 토큰 검증 활성화
+[2026-05-25 14:05:54] [WARNING] [scheduler] [INFO] 데이터베이스 연결 성공
+[2026-05-25 14:06:54] [DEBUG] [worker] [INFO] 라우터 등록: /api/users
+[2026-05-25 14:07:54] [WARNING] [monitor] [DEBUG] 연결 문자열: postgresql://localhost:5432/app_db
+[2026-05-25 14:08:54] [INFO] [scheduler] [INFO] 라우터 등록: /api/users
+[2026-05-25 14:09:54] [INFO] [worker] [INFO] 캐시 초기화
+[2026-05-25 14:10:54] [DEBUG] [scheduler] [DEBUG] 연결 문자열: postgresql://localhost:5432/app_db
+[2026-05-25 14:11:54] [DEBUG] [worker] [INFO] 라우터 등록: /api/users
+[2026-05-25 14:12:54] [WARNING] [scheduler] [INFO] 라우터 등록: /api/users
+[2026-05-25 14:13:54] [INFO] [storage] [DEBUG] 연결 문자열: postgresql://localhost:5432/app_db
+[2026-05-25 14:14:54] [INFO] [worker] [DEBUG] 웹 서버 포트 3000 바인딩
+[2026-05-25 14:15:54] [DEBUG] [auth] [DEBUG] 설정 로드: config.json
+[2026-05-25 14:16:54] [WARNING] [storage] [INFO] 대기 중...
+[2026-05-25 14:17:54] [ERROR] [monitor] [INFO] 애플리케이션 시작 완료
+[2026-05-25 14:18:54] [INFO] [database] [DEBUG] 요청 수신: GET /api/users
+[2026-05-25 14:19:54] [DEBUG] [auth] [INFO] 스케줄러 시작
+[2026-05-25 14:20:54] [INFO] [storage] [DEBUG] 설정 로드: config.json
+[2026-05-25 14:21:54] [DEBUG] [cache] [INFO] 라우터 등록: /api/posts
+[2026-05-25 14:22:54] [INFO] [monitor] [DEBUG] 쿼리 실행: SELECT * FROM users LIMIT 100
+[2026-05-25 14:23:54] [INFO] [scheduler] [DEBUG] Redis 연결 확인
+[2026-05-25 14:24:54] [WARNING] [scheduler] [WARNING] 메모리 사용량 65%
+[2026-05-25 14:25:54] [INFO] [api] [DEBUG] 쿼리 실행: SELECT * FROM users LIMIT 100
+[2026-05-25 14:26:54] [WARNING] [monitor] [DEBUG] 정기 작업 등록: 매시간 리포트 생성
+[2026-05-25 14:27:54] [INFO] [api] [DEBUG] 요청 로깅 미들웨어 활성화
+[2026-05-25 14:28:54] [INFO] [database] [INFO] 캐시 초기화
+[2026-05-25 14:29:54] [INFO] [database] [INFO] 라우터 등록: /api/comments
+[2026-05-25 14:30:54] [INFO] [cache] [WARNING] API 응답 시간 지연 감지 (2500ms)
+[2026-05-25 14:31:54] [WARNING] [worker] [INFO] 사용자 1000명 로드 완료
+[2026-05-25 14:32:54] [WARNING] [storage] [DEBUG] 정기 작업 등록: 매일 자정 백업
+[2026-05-25 14:33:54] [ERROR] [worker] [INFO] 라우터 등록: /api/posts
+[2026-05-25 14:34:54] [WARNING] [database] [INFO] 웹 서버 시작
+[2026-05-25 14:35:54] [ERROR] [storage] [DEBUG] 메모리 사용량: 256MB
+[2026-05-25 14:36:54] [WARNING] [scheduler] [DEBUG] 웹 서버 포트 3000 바인딩
+[2026-05-25 14:37:54] [WARNING] [monitor] [INFO] 사용자 1000명 로드 완료
+[2026-05-25 14:38:54] [DEBUG] [auth] [DEBUG] 정기 작업 등록: 매시간 리포트 생성
+[2026-05-25 14:39:54] [WARNING] [auth] [INFO] 데이터베이스 연결 성공
+[2026-05-25 14:40:54] [INFO] [monitor] [DEBUG] JWT 토큰 검증 활성화
+[2026-05-25 14:41:54] [INFO] [scheduler] [DEBUG] 요청 로깅 미들웨어 활성화
+[2026-05-25 14:42:54] [INFO] [storage] [DEBUG] JWT 토큰 검증 활성화
+[2026-05-25 14:43:54] [ERROR] [monitor] [INFO] 시스템 시작
+[2026-05-25 14:44:54] [INFO] [scheduler] [INFO] 모니터링 시스템 시작
+[2026-05-25 14:45:54] [ERROR] [scheduler] [DEBUG] 요청 수신: GET /api/users
+[2026-05-25 14:46:54] [ERROR] [database] [WARNING] API 응답 시간 지연 감지 (2500ms)
+[2026-05-25 14:47:54] [WARNING] [database] [DEBUG] 메모리 사용량: 256MB
+[2026-05-25 14:48:54] [INFO] [auth] [INFO] 모니터링 시스템 시작
+[2026-05-25 14:49:54] [DEBUG] [scheduler] [DEBUG] JWT 토큰 검증 활성화
+[2026-05-25 14:50:54] [INFO] [worker] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-25 14:51:54] [ERROR] [scheduler] [INFO] Redis 캐시 준비 완료
+[2026-05-25 14:52:54] [ERROR] [database] [WARNING] 메모리 사용량 65%
+[2026-05-25 14:53:54] [INFO] [database] [INFO] 웹 서버 시작
+[2026-05-25 14:54:54] [ERROR] [auth] [INFO] 라우터 등록: /api/comments
+[2026-05-25 14:55:54] [INFO] [database] [INFO] 스케줄러 시작
+[2026-05-25 14:56:54] [ERROR] [storage] [INFO] 스케줄러 시작
+[2026-05-25 14:57:54] [ERROR] [worker] [INFO] 캐시 초기화
+[2026-05-25 14:58:54] [INFO] [auth] [DEBUG] 설정 로드: config.json
+[2026-05-25 14:59:54] [WARNING] [worker] [INFO] 애플리케이션 시작 완료
+[2026-05-25 15:00:54] [ERROR] [storage] [WARNING] API 응답 시간 지연 감지 (2500ms)
+[2026-05-25 15:01:54] [DEBUG] [monitor] [INFO] 라우터 등록: /api/users
+[2026-05-25 15:02:54] [WARNING] [database] [WARNING] 메모리 사용량 65%
+[2026-05-25 15:03:54] [WARNING] [database] [WARNING] 메모리 사용량 65%
+[2026-05-25 15:04:54] [DEBUG] [auth] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-25 15:05:54] [ERROR] [api] [DEBUG] 쿼리 실행: SELECT * FROM users LIMIT 100
+[2026-05-25 15:06:54] [INFO] [storage] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-25 15:07:54] [INFO] [database] [INFO] 사용자 1000명 로드 완료
+[2026-05-25 15:08:54] [INFO] [auth] [INFO] Redis 캐시 준비 완료
+[2026-05-25 15:09:54] [ERROR] [auth] [INFO] 인증 모듈 로드
+[2026-05-25 15:10:54] [ERROR] [cache] [DEBUG] 웹 서버 포트 3000 바인딩
+[2026-05-25 15:11:54] [DEBUG] [database] [INFO] 애플리케이션 시작 완료
+[2026-05-25 15:12:54] [INFO] [worker] [INFO] 라우터 등록: /api/posts
+[2026-05-25 15:13:54] [INFO] [storage] [INFO] 스케줄러 시작
+[2026-05-25 15:14:54] [INFO] [scheduler] [INFO] 사용자 1000명 로드 완료
+[2026-05-25 15:15:54] [DEBUG] [monitor] [INFO] Redis 캐시 준비 완료
+[2026-05-25 15:16:54] [INFO] [worker] [DEBUG] 정기 작업 등록: 매일 자정 백업
+[2026-05-25 15:17:54] [ERROR] [worker] [DEBUG] 요청 로깅 미들웨어 활성화
+[2026-05-25 15:18:54] [INFO] [database] [DEBUG] 설정 로드: config.json
+[2026-05-25 15:19:54] [WARNING] [auth] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-25 15:20:54] [WARNING] [cache] [INFO] 애플리케이션 시작 완료
+[2026-05-25 15:21:54] [WARNING] [database] [INFO] 대기 중...
+[2026-05-25 15:22:54] [DEBUG] [api] [DEBUG] 정기 작업 등록: 매일 자정 백업
+[2026-05-25 15:23:54] [INFO] [monitor] [INFO] 라우터 등록: /api/comments
+[2026-05-25 15:24:54] [INFO] [storage] [DEBUG] 요청 로깅 미들웨어 활성화
+[2026-05-25 15:25:54] [WARNING] [worker] [DEBUG] 연결 문자열: postgresql://localhost:5432/app_db
+[2026-05-25 15:26:54] [WARNING] [storage] [DEBUG] 정기 작업 등록: 매시간 리포트 생성
+[2026-05-25 15:27:54] [ERROR] [storage] [DEBUG] 메모리 사용량: 256MB
+[2026-05-25 15:28:54] [WARNING] [cache] [INFO] 인증 모듈 로드
+[2026-05-25 15:29:54] [DEBUG] [api] [INFO] 애플리케이션 시작 완료
+[2026-05-25 15:30:54] [ERROR] [cache] [DEBUG] Redis 연결 확인
+[2026-05-25 15:31:54] [ERROR] [api] [INFO] 스케줄러 시작
+[2026-05-25 15:32:54] [ERROR] [scheduler] [WARNING] 메모리 사용량 65%
+[2026-05-25 15:33:54] [INFO] [database] [DEBUG] Express 미들웨어 로드
+[2026-05-25 15:34:54] [ERROR] [monitor] [INFO] 시스템 시작
+[2026-05-25 15:35:54] [ERROR] [scheduler] [DEBUG] 요청 수신: GET /api/users
+[2026-05-25 15:36:54] [ERROR] [worker] [INFO] 시스템 시작
+[2026-05-25 15:37:54] [ERROR] [worker] [DEBUG] 연결 문자열: postgresql://localhost:5432/app_db
+[2026-05-25 15:38:54] [INFO] [scheduler] [WARNING] 메모리 사용량 65%
+[2026-05-25 15:39:54] [DEBUG] [worker] [INFO] 라우터 등록: /api/comments
+[2026-05-25 15:40:54] [DEBUG] [auth] [WARNING] 메모리 사용량 65%
+[2026-05-25 15:41:54] [WARNING] [storage] [DEBUG] 메모리 사용량: 256MB
+[2026-05-25 15:42:54] [ERROR] [api] [WARNING] 메모리 사용량 65%
+[2026-05-25 15:43:54] [WARNING] [api] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-25 15:44:54] [ERROR] [worker] [DEBUG] 연결 문자열: postgresql://localhost:5432/app_db
+[2026-05-25 15:45:54] [INFO] [scheduler] [WARNING] 메모리 사용량 65%
+[2026-05-25 15:46:54] [WARNING] [storage] [INFO] 라우터 등록: /api/posts
+[2026-05-25 15:47:54] [WARNING] [api] [WARNING] API 응답 시간 지연 감지 (2500ms)
+[2026-05-25 15:48:54] [ERROR] [database] [INFO] 애플리케이션 시작 완료
+[2026-05-25 15:49:54] [WARNING] [storage] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-25 15:50:54] [DEBUG] [cache] [DEBUG] 쿼리 실행: SELECT * FROM users LIMIT 100
+[2026-05-25 15:51:54] [INFO] [scheduler] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-25 15:52:54] [ERROR] [scheduler] [DEBUG] 쿼리 실행: SELECT * FROM users LIMIT 100
+[2026-05-25 15:53:54] [DEBUG] [cache] [INFO] 인증 모듈 로드
+[2026-05-25 15:54:54] [INFO] [auth] [WARNING] API 응답 시간 지연 감지 (2500ms)
+[2026-05-25 15:55:54] [INFO] [database] [DEBUG] 웹 서버 포트 3000 바인딩
+[2026-05-25 15:56:54] [DEBUG] [worker] [INFO] 모니터링 시스템 시작
+[2026-05-25 15:57:54] [WARNING] [database] [INFO] 라우터 등록: /api/users
+[2026-05-25 15:58:54] [DEBUG] [database] [INFO] 라우터 등록: /api/comments
+[2026-05-25 15:59:54] [WARNING] [auth] [WARNING] 메모리 사용량 65%
+[2026-05-25 16:00:54] [WARNING] [cache] [INFO] 대기 중...
+[2026-05-25 16:01:54] [INFO] [cache] [INFO] 웹 서버 시작
+[2026-05-25 16:02:54] [ERROR] [storage] [DEBUG] 웹 서버 포트 3000 바인딩
+[2026-05-25 16:03:54] [INFO] [scheduler] [DEBUG] JWT 토큰 검증 활성화
+[2026-05-25 16:04:54] [WARNING] [monitor] [INFO] 스케줄러 시작
+[2026-05-25 16:05:54] [DEBUG] [auth] [INFO] 사용자 1000명 로드 완료
+[2026-05-25 16:06:54] [DEBUG] [cache] [DEBUG] 정기 작업 등록: 매시간 리포트 생성
+[2026-05-25 16:07:54] [DEBUG] [storage] [INFO] 라우터 등록: /api/comments
+[2026-05-25 16:08:54] [INFO] [storage] [INFO] 라우터 등록: /api/posts
+[2026-05-25 16:09:54] [DEBUG] [cache] [WARNING] API 응답 시간 지연 감지 (2500ms)
+[2026-05-25 16:10:54] [DEBUG] [scheduler] [INFO] 대기 중...
+[2026-05-25 16:11:54] [INFO] [worker] [DEBUG] 연결 문자열: postgresql://localhost:5432/app_db
+[2026-05-25 16:12:54] [ERROR] [worker] [INFO] 대기 중...
+[2026-05-25 16:13:54] [WARNING] [database] [WARNING] API 응답 시간 지연 감지 (2500ms)
+[2026-05-25 16:14:54] [DEBUG] [database] [INFO] 라우터 등록: /api/comments
+[2026-05-25 16:15:54] [ERROR] [worker] [DEBUG] 웹 서버 포트 3000 바인딩
+[2026-05-25 16:16:54] [ERROR] [database] [INFO] 사용자 1000명 로드 완료
+[2026-05-25 16:17:54] [ERROR] [monitor] [INFO] 데이터베이스 연결
+[2026-05-25 16:18:54] [DEBUG] [storage] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-25 16:19:54] [DEBUG] [database] [DEBUG] 연결 문자열: postgresql://localhost:5432/app_db
+[2026-05-25 16:20:54] [WARNING] [scheduler] [DEBUG] 요청 수신: GET /api/users
+[2026-05-25 16:21:54] [DEBUG] [cache] [INFO] 스케줄러 시작
+[2026-05-25 16:22:54] [WARNING] [auth] [DEBUG] Redis 연결 확인
+[2026-05-25 16:23:54] [DEBUG] [worker] [DEBUG] 정기 작업 등록: 매시간 리포트 생성
+[2026-05-25 16:24:54] [WARNING] [worker] [INFO] Redis 캐시 준비 완료
+[2026-05-25 16:25:54] [INFO] [database] [DEBUG] Redis 연결 확인
+[2026-05-25 16:26:54] [INFO] [auth] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-25 16:27:54] [INFO] [auth] [INFO] 캐시 초기화
+[2026-05-25 16:28:54] [INFO] [scheduler] [INFO] 캐시 초기화
+[2026-05-25 16:29:54] [DEBUG] [scheduler] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-25 16:30:54] [WARNING] [storage] [INFO] 데이터베이스 연결 성공
+[2026-05-25 16:31:54] [ERROR] [api] [INFO] 대기 중...
+[2026-05-25 16:32:54] [ERROR] [scheduler] [INFO] 인증 모듈 로드
+[2026-05-25 16:33:54] [DEBUG] [storage] [INFO] 데이터베이스 연결
+[2026-05-25 16:34:54] [ERROR] [monitor] [DEBUG] 메모리 사용량: 256MB
+[2026-05-25 16:35:54] [WARNING] [storage] [INFO] 스케줄러 시작
+[2026-05-25 16:36:54] [DEBUG] [monitor] [DEBUG] 메모리 사용량: 256MB
+[2026-05-25 16:37:54] [WARNING] [monitor] [DEBUG] 쿼리 실행: SELECT * FROM users LIMIT 100
+[2026-05-25 16:38:54] [WARNING] [api] [WARNING] 메모리 사용량 65%
+[2026-05-25 16:39:54] [ERROR] [api] [DEBUG] 웹 서버 포트 3000 바인딩
+[2026-05-25 16:40:54] [ERROR] [storage] [INFO] 애플리케이션 시작 완료
+[2026-05-25 16:41:54] [DEBUG] [scheduler] [INFO] 시스템 시작
+[2026-05-25 16:42:54] [DEBUG] [auth] [INFO] 사용자 1000명 로드 완료
+[2026-05-25 16:43:54] [ERROR] [worker] [INFO] 라우터 등록: /api/users
+[2026-05-25 16:44:54] [WARNING] [auth] [INFO] 애플리케이션 시작 완료
+[2026-05-25 16:45:54] [WARNING] [worker] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-25 16:46:54] [DEBUG] [worker] [INFO] 사용자 1000명 로드 완료
+[2026-05-25 16:47:54] [WARNING] [storage] [DEBUG] 쿼리 실행: SELECT * FROM users LIMIT 100
+[2026-05-25 16:48:54] [DEBUG] [worker] [INFO] 대기 중...
+[2026-05-25 16:49:54] [WARNING] [monitor] [DEBUG] 웹 서버 포트 3000 바인딩
+[2026-05-25 16:50:54] [DEBUG] [worker] [WARNING] 메모리 사용량 65%
+[2026-05-25 16:51:54] [WARNING] [cache] [INFO] 시스템 시작
+[2026-05-25 16:52:54] [DEBUG] [scheduler] [DEBUG] 웹 서버 포트 3000 바인딩
+[2026-05-25 16:53:54] [INFO] [monitor] [INFO] 시스템 시작
+[2026-05-25 16:54:54] [ERROR] [worker] [INFO] 라우터 등록: /api/comments
+[2026-05-25 16:55:54] [DEBUG] [scheduler] [DEBUG] 요청 수신: GET /api/users
+[2026-05-25 16:56:54] [INFO] [monitor] [INFO] 애플리케이션 시작 완료
+[2026-05-25 16:57:54] [ERROR] [auth] [INFO] 웹 서버 시작
+[2026-05-25 16:58:54] [DEBUG] [scheduler] [INFO] Redis 캐시 준비 완료
+[2026-05-25 16:59:54] [INFO] [monitor] [INFO] 라우터 등록: /api/posts
+[2026-05-25 17:00:54] [DEBUG] [worker] [INFO] 시스템 시작
+[2026-05-25 17:01:54] [INFO] [auth] [INFO] Redis 캐시 준비 완료
+[2026-05-25 17:02:54] [DEBUG] [storage] [INFO] 라우터 등록: /api/posts
+[2026-05-25 17:03:54] [ERROR] [storage] [INFO] 라우터 등록: /api/posts
+[2026-05-25 17:04:54] [DEBUG] [auth] [DEBUG] JWT 토큰 검증 활성화
+[2026-05-25 17:05:54] [INFO] [storage] [DEBUG] 설정 로드: config.json
+[2026-05-25 17:06:54] [DEBUG] [scheduler] [DEBUG] 쿼리 실행: SELECT * FROM users LIMIT 100
+[2026-05-25 17:07:54] [DEBUG] [cache] [INFO] 대기 중...
+[2026-05-25 17:08:54] [INFO] [worker] [INFO] 캐시 초기화
+[2026-05-25 17:09:54] [DEBUG] [storage] [DEBUG] 요청 수신: GET /api/users
+[2026-05-25 17:10:54] [INFO] [database] [DEBUG] Redis 연결 확인
+[2026-05-25 17:11:54] [DEBUG] [api] [INFO] 인증 모듈 로드
+[2026-05-25 17:12:54] [DEBUG] [worker] [INFO] 스케줄러 시작
+[2026-05-25 17:13:54] [WARNING] [auth] [INFO] 인증 모듈 로드
+[2026-05-25 17:14:54] [DEBUG] [database] [INFO] 대기 중...
+[2026-05-25 17:15:54] [ERROR] [auth] [WARNING] 메모리 사용량 65%
+[2026-05-25 17:16:54] [WARNING] [worker] [INFO] 시스템 시작
+[2026-05-25 17:17:54] [ERROR] [monitor] [INFO] 라우터 등록: /api/users
+[2026-05-25 17:18:54] [DEBUG] [database] [INFO] 데이터베이스 연결
+[2026-05-25 17:19:54] [INFO] [scheduler] [DEBUG] 쿼리 실행: SELECT * FROM users LIMIT 100
+[2026-05-25 17:20:54] [DEBUG] [database] [DEBUG] 메모리 사용량: 256MB
+[2026-05-25 17:21:54] [INFO] [cache] [DEBUG] 쿼리 실행: SELECT * FROM users LIMIT 100
+[2026-05-25 17:22:54] [WARNING] [auth] [DEBUG] 메모리 사용량: 256MB
+[2026-05-25 17:23:54] [ERROR] [cache] [INFO] 라우터 등록: /api/posts
+[2026-05-25 17:24:54] [WARNING] [database] [INFO] 모니터링 시스템 시작
+[2026-05-25 17:25:54] [ERROR] [worker] [DEBUG] Redis 연결 확인
+[2026-05-25 17:26:54] [DEBUG] [database] [DEBUG] 연결 문자열: postgresql://localhost:5432/app_db
+[2026-05-25 17:27:54] [INFO] [worker] [INFO] 웹 서버 시작
+[2026-05-25 17:28:54] [WARNING] [monitor] [INFO] 시스템 시작
+[2026-05-25 17:29:54] [ERROR] [scheduler] [WARNING] API 응답 시간 지연 감지 (2500ms)
+[2026-05-25 17:30:54] [WARNING] [cache] [INFO] 애플리케이션 시작 완료
+[2026-05-25 17:31:54] [WARNING] [monitor] [DEBUG] 쿼리 실행: SELECT * FROM users LIMIT 100
+[2026-05-25 17:32:54] [ERROR] [scheduler] [DEBUG] Redis 연결 확인
+[2026-05-25 17:33:54] [WARNING] [scheduler] [INFO] 데이터베이스 연결
+[2026-05-25 17:34:54] [ERROR] [worker] [INFO] Redis 캐시 준비 완료
+[2026-05-25 17:35:54] [WARNING] [database] [INFO] 시스템 시작
+[2026-05-25 17:36:54] [ERROR] [scheduler] [INFO] 스케줄러 시작
+[2026-05-25 17:37:54] [WARNING] [worker] [WARNING] 메모리 사용량 65%
+[2026-05-25 17:38:54] [ERROR] [monitor] [DEBUG] 정기 작업 등록: 매시간 리포트 생성
+[2026-05-25 17:39:54] [ERROR] [auth] [INFO] 모니터링 시스템 시작
+[2026-05-25 17:40:54] [ERROR] [worker] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-25 17:41:54] [DEBUG] [scheduler] [INFO] 시스템 시작
+[2026-05-25 17:42:54] [INFO] [auth] [WARNING] 메모리 사용량 65%
+[2026-05-25 17:43:54] [DEBUG] [database] [WARNING] API 응답 시간 지연 감지 (2500ms)
+[2026-05-25 17:44:54] [DEBUG] [cache] [DEBUG] JWT 토큰 검증 활성화
+[2026-05-25 17:45:54] [INFO] [database] [DEBUG] Express 미들웨어 로드
+[2026-05-25 17:46:54] [WARNING] [database] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-25 17:47:54] [WARNING] [database] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-25 17:48:54] [DEBUG] [scheduler] [DEBUG] 쿼리 실행: SELECT * FROM users LIMIT 100
+[2026-05-25 17:49:54] [WARNING] [worker] [INFO] 라우터 등록: /api/users
+[2026-05-25 17:50:54] [ERROR] [auth] [INFO] 스케줄러 시작
+[2026-05-25 17:51:54] [ERROR] [api] [DEBUG] JWT 토큰 검증 활성화
+[2026-05-25 17:52:54] [INFO] [monitor] [INFO] 라우터 등록: /api/comments
+[2026-05-25 17:53:54] [DEBUG] [worker] [INFO] Redis 캐시 준비 완료
+[2026-05-25 17:54:54] [ERROR] [monitor] [WARNING] API 응답 시간 지연 감지 (2500ms)
+[2026-05-25 17:55:54] [WARNING] [auth] [DEBUG] 쿼리 실행: SELECT * FROM users LIMIT 100
+[2026-05-25 17:56:54] [ERROR] [scheduler] [INFO] 대기 중...
+[2026-05-25 17:57:54] [INFO] [api] [INFO] 라우터 등록: /api/posts
+[2026-05-25 17:58:54] [WARNING] [storage] [DEBUG] Redis 연결 확인
+[2026-05-25 17:59:54] [WARNING] [scheduler] [INFO] 사용자 1000명 로드 완료
+[2026-05-25 18:00:54] [ERROR] [storage] [WARNING] 메모리 사용량 65%
+[2026-05-25 18:01:54] [ERROR] [monitor] [DEBUG] Express 미들웨어 로드
+[2026-05-25 18:02:54] [INFO] [auth] [DEBUG] 메모리 사용량: 256MB
+[2026-05-25 18:03:54] [ERROR] [cache] [INFO] 웹 서버 시작
+[2026-05-25 18:04:54] [ERROR] [cache] [DEBUG] 정기 작업 등록: 매시간 리포트 생성
+[2026-05-25 18:05:54] [DEBUG] [api] [INFO] 스케줄러 시작
+[2026-05-25 18:06:54] [WARNING] [auth] [INFO] 사용자 1000명 로드 완료
+[2026-05-25 18:07:54] [WARNING] [worker] [DEBUG] 쿼리 실행: SELECT * FROM users LIMIT 100
+[2026-05-25 18:08:54] [ERROR] [api] [INFO] 캐시 초기화
+[2026-05-25 18:09:54] [WARNING] [storage] [INFO] Redis 캐시 준비 완료
+[2026-05-25 18:10:54] [WARNING] [monitor] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-25 18:11:54] [DEBUG] [scheduler] [INFO] 사용자 1000명 로드 완료
+[2026-05-25 18:12:54] [ERROR] [monitor] [INFO] 라우터 등록: /api/posts
+[2026-05-25 18:13:54] [INFO] [database] [DEBUG] 연결 문자열: postgresql://localhost:5432/app_db
+[2026-05-25 18:14:54] [WARNING] [worker] [INFO] 라우터 등록: /api/comments
+[2026-05-25 18:15:54] [DEBUG] [auth] [DEBUG] 요청 로깅 미들웨어 활성화
+[2026-05-25 18:16:54] [WARNING] [monitor] [INFO] 대기 중...
+[2026-05-25 18:17:54] [ERROR] [auth] [INFO] 대기 중...
+[2026-05-25 18:18:54] [WARNING] [monitor] [DEBUG] 메모리 사용량: 256MB
+[2026-05-25 18:19:54] [ERROR] [storage] [INFO] 모니터링 시스템 시작
+[2026-05-25 18:20:54] [DEBUG] [database] [INFO] 라우터 등록: /api/comments
+[2026-05-25 18:21:54] [INFO] [api] [INFO] 스케줄러 시작
+[2026-05-25 18:22:54] [DEBUG] [database] [INFO] 시스템 시작
+[2026-05-25 18:23:54] [INFO] [scheduler] [INFO] 모니터링 시스템 시작
+[2026-05-25 18:24:54] [DEBUG] [cache] [DEBUG] Redis 연결 확인
+[2026-05-25 18:25:54] [WARNING] [worker] [WARNING] API 응답 시간 지연 감지 (2500ms)
+[2026-05-25 18:26:54] [DEBUG] [scheduler] [DEBUG] Redis 연결 확인
+[2026-05-25 18:27:54] [ERROR] [scheduler] [INFO] 라우터 등록: /api/comments
+[2026-05-25 18:28:54] [DEBUG] [scheduler] [INFO] 모니터링 시스템 시작
+[2026-05-25 18:29:54] [INFO] [scheduler] [DEBUG] 정기 작업 등록: 매시간 리포트 생성
+[2026-05-25 18:30:54] [WARNING] [database] [INFO] 라우터 등록: /api/posts
+[2026-05-25 18:31:54] [ERROR] [scheduler] [INFO] 캐시 초기화
+[2026-05-25 18:32:54] [DEBUG] [storage] [INFO] 라우터 등록: /api/posts
+[2026-05-25 18:33:54] [DEBUG] [auth] [INFO] 라우터 등록: /api/posts
+[2026-05-25 18:34:54] [INFO] [worker] [INFO] 대기 중...
+[2026-05-25 18:35:54] [WARNING] [cache] [INFO] 라우터 등록: /api/comments
+[2026-05-25 18:36:54] [INFO] [database] [DEBUG] 정기 작업 등록: 매일 자정 백업
+[2026-05-25 18:37:54] [INFO] [monitor] [INFO] Redis 캐시 준비 완료
+[2026-05-25 18:38:54] [ERROR] [api] [WARNING] 메모리 사용량 65%
+[2026-05-25 18:39:54] [INFO] [worker] [DEBUG] 요청 수신: GET /api/users
+[2026-05-25 18:40:54] [WARNING] [auth] [DEBUG] Express 미들웨어 로드
+[2026-05-25 18:41:54] [DEBUG] [worker] [DEBUG] 요청 수신: GET /api/users
+[2026-05-25 18:42:54] [ERROR] [cache] [DEBUG] 정기 작업 등록: 매일 자정 백업
+[2026-05-25 18:43:54] [WARNING] [worker] [WARNING] API 응답 시간 지연 감지 (2500ms)
+[2026-05-25 18:44:54] [ERROR] [scheduler] [DEBUG] 설정 로드: config.json
+[2026-05-25 18:45:54] [ERROR] [monitor] [INFO] 모니터링 시스템 시작
+[2026-05-25 18:46:54] [ERROR] [storage] [INFO] 라우터 등록: /api/comments
+[2026-05-25 18:47:54] [ERROR] [cache] [WARNING] API 응답 시간 지연 감지 (2500ms)
+[2026-05-25 18:48:54] [DEBUG] [auth] [INFO] 라우터 등록: /api/comments
+[2026-05-25 18:49:54] [INFO] [cache] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-25 18:50:54] [WARNING] [cache] [INFO] Redis 캐시 준비 완료
+[2026-05-25 18:51:54] [WARNING] [monitor] [DEBUG] 연결 문자열: postgresql://localhost:5432/app_db
+[2026-05-25 18:52:54] [INFO] [database] [DEBUG] 설정 로드: config.json
+[2026-05-25 18:53:54] [INFO] [monitor] [INFO] 대기 중...
+[2026-05-25 18:54:54] [ERROR] [scheduler] [DEBUG] 메모리 사용량: 256MB
+[2026-05-25 18:55:54] [DEBUG] [database] [INFO] 스케줄러 시작
+[2026-05-25 18:56:54] [ERROR] [cache] [WARNING] 메모리 사용량 65%
+[2026-05-25 18:57:54] [WARNING] [api] [DEBUG] 요청 수신: GET /api/users
+[2026-05-25 18:58:54] [INFO] [auth] [INFO] 사용자 1000명 로드 완료
+[2026-05-25 18:59:54] [INFO] [cache] [INFO] Redis 캐시 준비 완료
+[2026-05-25 19:00:54] [DEBUG] [scheduler] [DEBUG] 정기 작업 등록: 매일 자정 백업
+[2026-05-25 19:01:54] [WARNING] [api] [INFO] 인증 모듈 로드
+[2026-05-25 19:02:54] [WARNING] [auth] [INFO] 라우터 등록: /api/users
+[2026-05-25 19:03:54] [WARNING] [cache] [INFO] 캐시 초기화
+[2026-05-25 19:04:54] [INFO] [storage] [INFO] 라우터 등록: /api/posts
+[2026-05-25 19:05:54] [DEBUG] [monitor] [INFO] 라우터 등록: /api/users
+[2026-05-25 19:06:54] [ERROR] [cache] [DEBUG] 정기 작업 등록: 매시간 리포트 생성
+[2026-05-25 19:07:54] [DEBUG] [storage] [DEBUG] JWT 토큰 검증 활성화
+[2026-05-25 19:08:54] [WARNING] [api] [DEBUG] 설정 로드: config.json
+[2026-05-25 19:09:54] [ERROR] [database] [INFO] 캐시 초기화
+[2026-05-25 19:10:54] [ERROR] [storage] [DEBUG] 요청 수신: GET /api/users
+[2026-05-25 19:11:54] [WARNING] [auth] [DEBUG] 웹 서버 포트 3000 바인딩
+[2026-05-25 19:12:54] [ERROR] [scheduler] [INFO] 모니터링 시스템 시작
+[2026-05-25 19:13:54] [INFO] [monitor] [WARNING] 메모리 사용량 65%
+[2026-05-25 19:14:54] [WARNING] [cache] [DEBUG] 메모리 사용량: 256MB
+[2026-05-25 19:15:54] [DEBUG] [worker] [DEBUG] 설정 로드: config.json
+[2026-05-25 19:16:54] [ERROR] [monitor] [INFO] 대기 중...
+[2026-05-25 19:17:54] [ERROR] [storage] [INFO] 라우터 등록: /api/users
+[2026-05-25 19:18:54] [DEBUG] [cache] [INFO] 라우터 등록: /api/users
+[2026-05-25 19:19:54] [DEBUG] [worker] [DEBUG] 쿼리 실행: SELECT * FROM users LIMIT 100
+[2026-05-25 19:20:54] [INFO] [api] [DEBUG] 연결 문자열: postgresql://localhost:5432/app_db
+[2026-05-25 19:21:54] [WARNING] [worker] [INFO] 대기 중...
+[2026-05-25 19:22:54] [INFO] [api] [INFO] 웹 서버 시작
+[2026-05-25 19:23:54] [WARNING] [auth] [INFO] 라우터 등록: /api/comments
+[2026-05-25 19:24:54] [ERROR] [database] [DEBUG] 설정 로드: config.json
+[2026-05-25 19:25:54] [INFO] [monitor] [INFO] 인증 모듈 로드
+[2026-05-25 19:26:54] [ERROR] [database] [DEBUG] 쿼리 실행: SELECT * FROM users LIMIT 100
+[2026-05-25 19:27:54] [DEBUG] [worker] [DEBUG] Redis 연결 확인
+[2026-05-25 19:28:54] [DEBUG] [scheduler] [INFO] 스케줄러 시작
+[2026-05-25 19:29:54] [INFO] [worker] [DEBUG] 정기 작업 등록: 매일 자정 백업
+[2026-05-25 19:30:54] [ERROR] [monitor] [INFO] 인증 모듈 로드
+[2026-05-25 19:31:54] [WARNING] [monitor] [DEBUG] 요청 수신: GET /api/users
+[2026-05-25 19:32:54] [ERROR] [worker] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-25 19:33:54] [WARNING] [auth] [DEBUG] 정기 작업 등록: 매시간 리포트 생성
+[2026-05-25 19:34:54] [WARNING] [monitor] [DEBUG] 웹 서버 포트 3000 바인딩
+[2026-05-25 19:35:54] [WARNING] [scheduler] [DEBUG] 요청 로깅 미들웨어 활성화
+[2026-05-25 19:36:54] [DEBUG] [database] [INFO] 모니터링 시스템 시작
+[2026-05-25 19:37:54] [INFO] [worker] [DEBUG] JWT 토큰 검증 활성화
+[2026-05-25 19:38:54] [WARNING] [worker] [INFO] 애플리케이션 시작 완료
+[2026-05-25 19:39:54] [WARNING] [api] [INFO] 라우터 등록: /api/posts
+[2026-05-25 19:40:54] [INFO] [worker] [INFO] 데이터베이스 연결
+[2026-05-25 19:41:54] [INFO] [cache] [DEBUG] 웹 서버 포트 3000 바인딩
+[2026-05-25 19:42:54] [DEBUG] [monitor] [INFO] 데이터베이스 연결 성공
+[2026-05-25 19:43:54] [WARNING] [auth] [INFO] 데이터베이스 연결 성공
+[2026-05-25 19:44:54] [ERROR] [storage] [INFO] 캐시 초기화
+[2026-05-25 19:45:54] [ERROR] [worker] [DEBUG] 웹 서버 포트 3000 바인딩
+[2026-05-25 19:46:54] [WARNING] [scheduler] [INFO] 캐시 초기화
+[2026-05-25 19:47:54] [INFO] [monitor] [DEBUG] 정기 작업 등록: 매시간 리포트 생성
+[2026-05-25 19:48:54] [ERROR] [monitor] [INFO] 라우터 등록: /api/comments
+[2026-05-25 19:49:54] [WARNING] [storage] [INFO] 스케줄러 시작
+[2026-05-25 19:50:54] [DEBUG] [cache] [INFO] 사용자 1000명 로드 완료
+[2026-05-25 19:51:54] [ERROR] [monitor] [INFO] 데이터베이스 연결
+[2026-05-25 19:52:54] [ERROR] [api] [WARNING] 메모리 사용량 65%
+[2026-05-25 19:53:54] [INFO] [cache] [DEBUG] 요청 로깅 미들웨어 활성화
+[2026-05-25 19:54:54] [INFO] [monitor] [DEBUG] 연결 문자열: postgresql://localhost:5432/app_db
+[2026-05-25 19:55:54] [ERROR] [auth] [INFO] 사용자 1000명 로드 완료
+[2026-05-25 19:56:54] [ERROR] [scheduler] [INFO] 인증 모듈 로드
+[2026-05-25 19:57:54] [WARNING] [database] [INFO] 라우터 등록: /api/comments
+[2026-05-25 19:58:54] [ERROR] [auth] [INFO] 대기 중...
+[2026-05-25 19:59:54] [INFO] [database] [DEBUG] JWT 토큰 검증 활성화
+[2026-05-25 20:00:54] [DEBUG] [worker] [INFO] 라우터 등록: /api/users
+[2026-05-25 20:01:54] [INFO] [cache] [INFO] 모니터링 시스템 시작
+[2026-05-25 20:02:54] [INFO] [scheduler] [DEBUG] 쿼리 실행: SELECT * FROM users LIMIT 100
+[2026-05-25 20:03:54] [INFO] [auth] [INFO] Redis 캐시 준비 완료
+[2026-05-25 20:04:54] [DEBUG] [worker] [DEBUG] 정기 작업 등록: 매일 자정 백업
+[2026-05-25 20:05:54] [WARNING] [scheduler] [INFO] 데이터베이스 연결 성공
+[2026-05-25 20:06:54] [WARNING] [worker] [DEBUG] Redis 연결 확인
+[2026-05-25 20:07:54] [WARNING] [monitor] [WARNING] 메모리 사용량 65%
+[2026-05-25 20:08:54] [ERROR] [worker] [INFO] 스케줄러 시작
+[2026-05-25 20:09:54] [WARNING] [api] [WARNING] API 응답 시간 지연 감지 (2500ms)
+[2026-05-25 20:10:54] [INFO] [auth] [DEBUG] Express 미들웨어 로드
+[2026-05-25 20:11:54] [WARNING] [cache] [DEBUG] JWT 토큰 검증 활성화
+[2026-05-25 20:12:54] [ERROR] [storage] [INFO] 라우터 등록: /api/comments
+[2026-05-25 20:13:54] [INFO] [cache] [DEBUG] 메모리 사용량: 256MB
+[2026-05-25 20:14:54] [INFO] [auth] [DEBUG] 요청 수신: GET /api/users
+[2026-05-25 20:15:54] [WARNING] [scheduler] [INFO] 모니터링 시스템 시작
+[2026-05-25 20:16:54] [INFO] [worker] [INFO] 웹 서버 시작
+[2026-05-25 20:17:54] [ERROR] [api] [INFO] 인증 모듈 로드
+[2026-05-25 20:18:54] [DEBUG] [database] [DEBUG] 설정 로드: config.json
+[2026-05-25 20:19:54] [INFO] [storage] [DEBUG] 메모리 사용량: 256MB
+[2026-05-25 20:20:54] [DEBUG] [monitor] [DEBUG] 요청 수신: GET /api/users
+[2026-05-25 20:21:54] [INFO] [monitor] [INFO] 라우터 등록: /api/posts
+[2026-05-25 20:22:54] [INFO] [api] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-25 20:23:54] [DEBUG] [storage] [DEBUG] 요청 로깅 미들웨어 활성화
+[2026-05-25 20:24:54] [INFO] [storage] [INFO] 시스템 시작
+[2026-05-25 20:25:54] [ERROR] [api] [WARNING] API 응답 시간 지연 감지 (2500ms)
+[2026-05-25 20:26:54] [WARNING] [api] [INFO] 시스템 시작
+[2026-05-25 20:27:54] [ERROR] [worker] [INFO] 라우터 등록: /api/comments
+[2026-05-25 20:28:54] [WARNING] [scheduler] [DEBUG] Express 미들웨어 로드
+[2026-05-25 20:29:54] [INFO] [cache] [WARNING] API 응답 시간 지연 감지 (2500ms)
+[2026-05-25 20:30:54] [WARNING] [api] [DEBUG] 쿼리 실행: SELECT * FROM users LIMIT 100
+[2026-05-25 20:31:54] [ERROR] [database] [INFO] 모니터링 시스템 시작
+[2026-05-25 20:32:54] [ERROR] [monitor] [INFO] 데이터베이스 연결 성공
+[2026-05-25 20:33:54] [INFO] [api] [DEBUG] Express 미들웨어 로드
+[2026-05-25 20:34:54] [INFO] [cache] [DEBUG] 요청 로깅 미들웨어 활성화
+[2026-05-25 20:35:54] [INFO] [auth] [DEBUG] 연결 문자열: postgresql://localhost:5432/app_db
+[2026-05-25 20:36:54] [DEBUG] [scheduler] [DEBUG] 정기 작업 등록: 매시간 리포트 생성
+[2026-05-25 20:37:54] [DEBUG] [api] [DEBUG] 메모리 사용량: 256MB
+[2026-05-25 20:38:54] [DEBUG] [worker] [DEBUG] Redis 연결 확인
+[2026-05-25 20:39:54] [INFO] [storage] [INFO] Redis 캐시 준비 완료
+[2026-05-25 20:40:54] [DEBUG] [worker] [DEBUG] 쿼리 실행: SELECT * FROM users LIMIT 100
+[2026-05-25 20:41:54] [INFO] [cache] [INFO] Redis 캐시 준비 완료
+[2026-05-25 20:42:54] [INFO] [api] [INFO] 대기 중...
+[2026-05-25 20:43:54] [ERROR] [auth] [INFO] 스케줄러 시작
+[2026-05-25 20:44:54] [WARNING] [api] [DEBUG] 정기 작업 등록: 매시간 리포트 생성
+[2026-05-25 20:45:54] [ERROR] [auth] [DEBUG] 요청 수신: GET /api/users
+[2026-05-25 20:46:54] [ERROR] [monitor] [DEBUG] 연결 문자열: postgresql://localhost:5432/app_db
+[2026-05-25 20:47:54] [WARNING] [monitor] [WARNING] API 응답 시간 지연 감지 (2500ms)
+[2026-05-25 20:48:54] [INFO] [storage] [WARNING] 메모리 사용량 65%
+[2026-05-25 20:49:54] [ERROR] [auth] [INFO] 인증 모듈 로드
+[2026-05-25 20:50:54] [DEBUG] [auth] [INFO] 사용자 1000명 로드 완료
+[2026-05-25 20:51:54] [DEBUG] [api] [INFO] 라우터 등록: /api/users
+[2026-05-25 20:52:54] [DEBUG] [monitor] [DEBUG] 웹 서버 포트 3000 바인딩
+[2026-05-25 20:53:54] [DEBUG] [scheduler] [WARNING] API 응답 시간 지연 감지 (2500ms)
+[2026-05-25 20:54:54] [DEBUG] [storage] [DEBUG] 요청 로깅 미들웨어 활성화
+[2026-05-25 20:55:54] [DEBUG] [storage] [DEBUG] 쿼리 실행: SELECT * FROM users LIMIT 100
+[2026-05-25 20:56:54] [WARNING] [scheduler] [DEBUG] 설정 로드: config.json
+[2026-05-25 20:57:54] [ERROR] [database] [DEBUG] 정기 작업 등록: 매일 자정 백업
+[2026-05-25 20:58:54] [INFO] [api] [DEBUG] 연결 문자열: postgresql://localhost:5432/app_db
+[2026-05-25 20:59:54] [WARNING] [api] [INFO] 사용자 1000명 로드 완료
+[2026-05-25 21:00:54] [ERROR] [api] [INFO] 인증 모듈 로드
+[2026-05-25 21:01:54] [WARNING] [storage] [INFO] 대기 중...
+[2026-05-25 21:02:54] [INFO] [storage] [INFO] Redis 캐시 준비 완료
+[2026-05-25 21:03:54] [DEBUG] [monitor] [DEBUG] 설정 로드: config.json
+[2026-05-25 21:04:54] [WARNING] [database] [WARNING] API 응답 시간 지연 감지 (2500ms)
+[2026-05-25 21:05:54] [ERROR] [cache] [INFO] 캐시 초기화
+[2026-05-25 21:06:54] [ERROR] [storage] [INFO] 라우터 등록: /api/posts
+[2026-05-25 21:07:54] [ERROR] [worker] [DEBUG] 웹 서버 포트 3000 바인딩
+[2026-05-25 21:08:54] [DEBUG] [worker] [INFO] 애플리케이션 시작 완료
+[2026-05-25 21:09:54] [ERROR] [auth] [DEBUG] 설정 로드: config.json
+[2026-05-25 21:10:54] [WARNING] [worker] [DEBUG] JWT 토큰 검증 활성화
+[2026-05-25 21:11:54] [DEBUG] [worker] [INFO] 시스템 시작
+[2026-05-25 21:12:54] [DEBUG] [api] [DEBUG] Redis 연결 확인
+[2026-05-25 21:13:54] [ERROR] [worker] [INFO] 인증 모듈 로드
+[2026-05-25 21:14:54] [WARNING] [worker] [DEBUG] Express 미들웨어 로드
+[2026-05-25 21:15:54] [WARNING] [auth] [INFO] 스케줄러 시작
+[2026-05-25 21:16:54] [DEBUG] [scheduler] [DEBUG] Redis 연결 확인
+[2026-05-25 21:17:54] [DEBUG] [database] [DEBUG] 정기 작업 등록: 매일 자정 백업
+[2026-05-25 21:18:54] [WARNING] [scheduler] [INFO] Redis 캐시 준비 완료
+[2026-05-25 21:19:54] [INFO] [monitor] [INFO] Redis 캐시 준비 완료
+[2026-05-25 21:20:54] [INFO] [database] [INFO] 웹 서버 시작
+[2026-05-25 21:21:54] [WARNING] [api] [INFO] 라우터 등록: /api/users
+[2026-05-25 21:22:54] [INFO] [api] [INFO] 대기 중...
+[2026-05-25 21:23:54] [ERROR] [worker] [INFO] 웹 서버 시작
+[2026-05-25 21:24:54] [WARNING] [monitor] [WARNING] 메모리 사용량 65%
+[2026-05-25 21:25:54] [INFO] [cache] [INFO] 사용자 1000명 로드 완료
+[2026-05-25 21:26:54] [WARNING] [api] [INFO] 웹 서버 시작
+[2026-05-25 21:27:54] [DEBUG] [database] [DEBUG] 설정 로드: config.json
+[2026-05-25 21:28:54] [INFO] [database] [DEBUG] 요청 로깅 미들웨어 활성화
+[2026-05-25 21:29:54] [INFO] [api] [INFO] 인증 모듈 로드
+[2026-05-25 21:30:54] [WARNING] [api] [INFO] 시스템 시작
+[2026-05-25 21:31:54] [DEBUG] [storage] [INFO] 라우터 등록: /api/comments
+[2026-05-25 21:32:54] [DEBUG] [monitor] [DEBUG] 웹 서버 포트 3000 바인딩
+[2026-05-25 21:33:54] [ERROR] [api] [DEBUG] 웹 서버 포트 3000 바인딩
+[2026-05-25 21:34:54] [ERROR] [storage] [INFO] 라우터 등록: /api/comments
+[2026-05-25 21:35:54] [INFO] [auth] [INFO] 라우터 등록: /api/users
+[2026-05-25 21:36:54] [DEBUG] [monitor] [INFO] 대기 중...
+[2026-05-25 21:37:54] [WARNING] [api] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-25 21:38:54] [ERROR] [storage] [INFO] 라우터 등록: /api/comments
+[2026-05-25 21:39:54] [INFO] [database] [DEBUG] Redis 연결 확인
+[2026-05-25 21:40:54] [ERROR] [database] [DEBUG] 정기 작업 등록: 매시간 리포트 생성
+[2026-05-25 21:41:54] [INFO] [api] [INFO] 데이터베이스 연결 성공
+[2026-05-25 21:42:54] [WARNING] [storage] [INFO] 라우터 등록: /api/users
+[2026-05-25 21:43:54] [INFO] [auth] [INFO] 스케줄러 시작
+[2026-05-25 21:44:54] [DEBUG] [database] [DEBUG] 요청 로깅 미들웨어 활성화
+[2026-05-25 21:45:54] [DEBUG] [monitor] [WARNING] 메모리 사용량 65%
+[2026-05-25 21:46:54] [DEBUG] [storage] [DEBUG] Express 미들웨어 로드
+[2026-05-25 21:47:54] [INFO] [monitor] [DEBUG] Redis 연결 확인
+[2026-05-25 21:48:54] [ERROR] [scheduler] [INFO] 라우터 등록: /api/users
+[2026-05-25 21:49:54] [DEBUG] [scheduler] [DEBUG] 정기 작업 등록: 매시간 리포트 생성
+[2026-05-25 21:50:54] [ERROR] [cache] [DEBUG] 요청 로깅 미들웨어 활성화
+[2026-05-25 21:51:54] [DEBUG] [auth] [DEBUG] 연결 문자열: postgresql://localhost:5432/app_db
+[2026-05-25 21:52:54] [ERROR] [monitor] [DEBUG] 정기 작업 등록: 매시간 리포트 생성
+[2026-05-25 21:53:54] [DEBUG] [api] [INFO] 애플리케이션 시작 완료
+[2026-05-25 21:54:54] [INFO] [cache] [INFO] 웹 서버 시작
+[2026-05-25 21:55:54] [WARNING] [cache] [INFO] 시스템 시작
+[2026-05-25 21:56:54] [INFO] [storage] [WARNING] API 응답 시간 지연 감지 (2500ms)
+[2026-05-25 21:57:54] [ERROR] [monitor] [INFO] 캐시 초기화
+[2026-05-25 21:58:54] [DEBUG] [monitor] [INFO] 애플리케이션 시작 완료
+[2026-05-25 21:59:54] [DEBUG] [api] [INFO] 모니터링 시스템 시작
+[2026-05-25 22:00:54] [ERROR] [monitor] [INFO] Redis 캐시 준비 완료
+[2026-05-25 22:01:54] [INFO] [cache] [DEBUG] Express 미들웨어 로드
+[2026-05-25 22:02:54] [DEBUG] [api] [INFO] 애플리케이션 시작 완료
+[2026-05-25 22:03:54] [INFO] [database] [INFO] 모니터링 시스템 시작
+[2026-05-25 22:04:54] [DEBUG] [database] [INFO] 인증 모듈 로드
+[2026-05-25 22:05:54] [ERROR] [api] [INFO] 인증 모듈 로드
+[2026-05-25 22:06:54] [ERROR] [worker] [INFO] 라우터 등록: /api/posts
+[2026-05-25 22:07:54] [ERROR] [cache] [INFO] 인증 모듈 로드
+[2026-05-25 22:08:54] [INFO] [api] [INFO] 대기 중...
+[2026-05-25 22:09:54] [WARNING] [monitor] [INFO] 사용자 1000명 로드 완료
+[2026-05-25 22:10:54] [DEBUG] [api] [INFO] 캐시 초기화
+[2026-05-25 22:11:54] [DEBUG] [auth] [INFO] 인증 모듈 로드
+[2026-05-25 22:12:54] [ERROR] [worker] [INFO] 라우터 등록: /api/comments
+[2026-05-25 22:13:54] [DEBUG] [scheduler] [DEBUG] 연결 문자열: postgresql://localhost:5432/app_db
+[2026-05-25 22:14:54] [INFO] [monitor] [DEBUG] 연결 문자열: postgresql://localhost:5432/app_db
+[2026-05-25 22:15:54] [INFO] [api] [INFO] Redis 캐시 준비 완료
+[2026-05-25 22:16:54] [ERROR] [monitor] [INFO] 웹 서버 시작
+[2026-05-25 22:17:54] [WARNING] [scheduler] [DEBUG] Express 미들웨어 로드
+[2026-05-25 22:18:54] [WARNING] [auth] [WARNING] 메모리 사용량 65%
+[2026-05-25 22:19:54] [INFO] [database] [DEBUG] Express 미들웨어 로드
+[2026-05-25 22:20:54] [WARNING] [scheduler] [DEBUG] Express 미들웨어 로드
+[2026-05-25 22:21:54] [WARNING] [database] [DEBUG] 웹 서버 포트 3000 바인딩
+[2026-05-25 22:22:54] [WARNING] [cache] [INFO] 라우터 등록: /api/users
+[2026-05-25 22:23:54] [ERROR] [cache] [DEBUG] JWT 토큰 검증 활성화
+[2026-05-25 22:24:54] [INFO] [api] [INFO] 사용자 1000명 로드 완료
+[2026-05-25 22:25:54] [INFO] [api] [WARNING] API 응답 시간 지연 감지 (2500ms)
+[2026-05-25 22:26:54] [ERROR] [scheduler] [DEBUG] 정기 작업 등록: 매시간 리포트 생성
+[2026-05-25 22:27:54] [INFO] [worker] [INFO] 라우터 등록: /api/comments
+[2026-05-25 22:28:54] [DEBUG] [auth] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-25 22:29:54] [ERROR] [api] [INFO] 데이터베이스 연결 성공
+[2026-05-25 22:30:54] [INFO] [storage] [DEBUG] 요청 수신: GET /api/users
+[2026-05-25 22:31:54] [DEBUG] [scheduler] [DEBUG] 요청 수신: GET /api/users
+[2026-05-25 22:32:54] [DEBUG] [auth] [DEBUG] 메모리 사용량: 256MB
+[2026-05-25 22:33:54] [ERROR] [database] [INFO] 사용자 1000명 로드 완료
+[2026-05-25 22:34:54] [INFO] [worker] [INFO] 애플리케이션 시작 완료
+[2026-05-25 22:35:54] [INFO] [cache] [DEBUG] JWT 토큰 검증 활성화
+[2026-05-25 22:36:54] [DEBUG] [auth] [INFO] 애플리케이션 시작 완료
+[2026-05-25 22:37:54] [ERROR] [scheduler] [DEBUG] 쿼리 실행: SELECT * FROM users LIMIT 100
+[2026-05-25 22:38:54] [WARNING] [scheduler] [WARNING] API 응답 시간 지연 감지 (2500ms)
+[2026-05-25 22:39:54] [ERROR] [cache] [INFO] 애플리케이션 시작 완료
+[2026-05-25 22:40:54] [INFO] [worker] [INFO] 데이터베이스 연결 성공
+[2026-05-25 22:41:54] [WARNING] [monitor] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-25 22:42:54] [WARNING] [scheduler] [INFO] 사용자 1000명 로드 완료
+[2026-05-25 22:43:54] [WARNING] [monitor] [INFO] 라우터 등록: /api/users
+[2026-05-25 22:44:54] [DEBUG] [api] [DEBUG] 웹 서버 포트 3000 바인딩
+[2026-05-25 22:45:54] [ERROR] [monitor] [INFO] 모니터링 시스템 시작
+[2026-05-25 22:46:54] [ERROR] [auth] [DEBUG] 정기 작업 등록: 매시간 리포트 생성
+[2026-05-25 22:47:54] [DEBUG] [worker] [DEBUG] 쿼리 실행: SELECT * FROM users LIMIT 100
+[2026-05-25 22:48:54] [DEBUG] [database] [INFO] 시스템 시작
+[2026-05-25 22:49:54] [DEBUG] [database] [DEBUG] 메모리 사용량: 256MB
+[2026-05-25 22:50:54] [DEBUG] [auth] [DEBUG] Express 미들웨어 로드
+[2026-05-25 22:51:54] [WARNING] [database] [DEBUG] Express 미들웨어 로드
+[2026-05-25 22:52:54] [WARNING] [auth] [DEBUG] 메모리 사용량: 256MB
+[2026-05-25 22:53:54] [DEBUG] [api] [INFO] 라우터 등록: /api/comments
+[2026-05-25 22:54:54] [WARNING] [storage] [WARNING] API 응답 시간 지연 감지 (2500ms)
+[2026-05-25 22:55:54] [ERROR] [cache] [DEBUG] 쿼리 실행: SELECT * FROM users LIMIT 100
+[2026-05-25 22:56:54] [DEBUG] [storage] [DEBUG] JWT 토큰 검증 활성화
+[2026-05-25 22:57:54] [ERROR] [database] [INFO] 라우터 등록: /api/posts
+[2026-05-25 22:58:54] [ERROR] [monitor] [DEBUG] 정기 작업 등록: 매시간 리포트 생성
+[2026-05-25 22:59:54] [INFO] [cache] [INFO] 라우터 등록: /api/comments
+[2026-05-25 23:00:54] [DEBUG] [cache] [DEBUG] 메모리 사용량: 256MB
+[2026-05-25 23:01:54] [ERROR] [auth] [INFO] 스케줄러 시작
+[2026-05-25 23:02:54] [DEBUG] [monitor] [INFO] 웹 서버 시작
+[2026-05-25 23:03:54] [DEBUG] [auth] [INFO] 사용자 1000명 로드 완료
+[2026-05-25 23:04:54] [DEBUG] [api] [INFO] 사용자 1000명 로드 완료
+[2026-05-25 23:05:54] [WARNING] [monitor] [DEBUG] 정기 작업 등록: 매시간 리포트 생성
+[2026-05-25 23:06:54] [INFO] [monitor] [DEBUG] 쿼리 실행: SELECT * FROM users LIMIT 100
+[2026-05-25 23:07:54] [ERROR] [monitor] [INFO] 데이터베이스 연결 성공
+[2026-05-25 23:08:54] [INFO] [api] [DEBUG] 메모리 사용량: 256MB
+[2026-05-25 23:09:54] [DEBUG] [api] [INFO] 사용자 1000명 로드 완료
+[2026-05-25 23:10:54] [WARNING] [monitor] [DEBUG] 설정 로드: config.json
+[2026-05-25 23:11:54] [DEBUG] [storage] [DEBUG] Redis 연결 확인
+[2026-05-25 23:12:54] [WARNING] [auth] [INFO] 데이터베이스 연결
+[2026-05-25 23:13:54] [INFO] [database] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-25 23:14:54] [WARNING] [api] [INFO] 대기 중...
+[2026-05-25 23:15:54] [ERROR] [worker] [INFO] 애플리케이션 시작 완료
+[2026-05-25 23:16:54] [ERROR] [api] [INFO] 웹 서버 시작
+[2026-05-25 23:17:54] [WARNING] [api] [INFO] 대기 중...
+[2026-05-25 23:18:54] [ERROR] [auth] [INFO] 모니터링 시스템 시작
+[2026-05-25 23:19:54] [WARNING] [cache] [WARNING] 메모리 사용량 65%
+[2026-05-25 23:20:54] [ERROR] [auth] [INFO] 애플리케이션 시작 완료
+[2026-05-25 23:21:54] [ERROR] [scheduler] [INFO] Redis 캐시 준비 완료
+[2026-05-25 23:22:54] [DEBUG] [database] [DEBUG] Redis 연결 확인
+[2026-05-25 23:23:54] [INFO] [database] [INFO] 캐시 초기화
+[2026-05-25 23:24:54] [WARNING] [auth] [DEBUG] 쿼리 실행: SELECT * FROM users LIMIT 100
+[2026-05-25 23:25:54] [ERROR] [api] [DEBUG] JWT 토큰 검증 활성화
+[2026-05-25 23:26:54] [INFO] [auth] [INFO] 데이터베이스 연결 성공
+[2026-05-25 23:27:54] [WARNING] [api] [DEBUG] 정기 작업 등록: 매일 자정 백업
+[2026-05-25 23:28:54] [DEBUG] [monitor] [DEBUG] 정기 작업 등록: 매일 자정 백업
+[2026-05-25 23:29:54] [INFO] [auth] [DEBUG] JWT 토큰 검증 활성화
+[2026-05-25 23:30:54] [WARNING] [auth] [INFO] 데이터베이스 연결
+[2026-05-25 23:31:54] [INFO] [database] [DEBUG] 요청 수신: GET /api/users
+[2026-05-25 23:32:54] [ERROR] [database] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-25 23:33:54] [INFO] [api] [DEBUG] 메모리 사용량: 256MB
+[2026-05-25 23:34:54] [WARNING] [monitor] [DEBUG] 연결 문자열: postgresql://localhost:5432/app_db
+[2026-05-25 23:35:54] [INFO] [database] [INFO] 웹 서버 시작
+[2026-05-25 23:36:54] [ERROR] [auth] [DEBUG] Redis 연결 확인
+[2026-05-25 23:37:54] [INFO] [cache] [INFO] 대기 중...
+[2026-05-25 23:38:54] [INFO] [api] [INFO] 스케줄러 시작
+[2026-05-25 23:39:54] [INFO] [worker] [INFO] 라우터 등록: /api/users
+[2026-05-25 23:40:54] [INFO] [scheduler] [WARNING] 메모리 사용량 65%
+[2026-05-25 23:41:54] [ERROR] [storage] [DEBUG] 웹 서버 포트 3000 바인딩
+[2026-05-25 23:42:54] [ERROR] [monitor] [INFO] 데이터베이스 연결
+[2026-05-25 23:43:54] [WARNING] [storage] [INFO] 라우터 등록: /api/posts
+[2026-05-25 23:44:54] [INFO] [worker] [INFO] 라우터 등록: /api/posts
+[2026-05-25 23:45:54] [WARNING] [auth] [DEBUG] 정기 작업 등록: 매시간 리포트 생성
+[2026-05-25 23:46:54] [ERROR] [database] [INFO] 사용자 1000명 로드 완료
+[2026-05-25 23:47:54] [INFO] [database] [INFO] 애플리케이션 시작 완료
+[2026-05-25 23:48:54] [ERROR] [monitor] [INFO] 라우터 등록: /api/comments
+[2026-05-25 23:49:54] [INFO] [database] [INFO] 모니터링 시스템 시작
+[2026-05-25 23:50:54] [INFO] [storage] [DEBUG] 쿼리 실행: SELECT * FROM users LIMIT 100
+[2026-05-25 23:51:54] [DEBUG] [storage] [DEBUG] 메모리 사용량: 256MB
+[2026-05-25 23:52:54] [DEBUG] [worker] [DEBUG] 정기 작업 등록: 매일 자정 백업
+[2026-05-25 23:53:54] [DEBUG] [monitor] [INFO] 웹 서버 시작
+[2026-05-25 23:54:54] [ERROR] [storage] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-25 23:55:54] [ERROR] [auth] [DEBUG] Redis 연결 확인
+[2026-05-25 23:56:54] [ERROR] [cache] [INFO] 캐시 초기화
+[2026-05-25 23:57:54] [ERROR] [api] [INFO] 사용자 1000명 로드 완료
+[2026-05-25 23:58:54] [WARNING] [worker] [INFO] 캐시 초기화
+[2026-05-25 23:59:54] [DEBUG] [cache] [DEBUG] 메모리 사용량: 256MB
+[2026-05-26 00:00:54] [INFO] [worker] [INFO] 라우터 등록: /api/posts
+[2026-05-26 00:01:54] [DEBUG] [database] [INFO] 인증 모듈 로드
+[2026-05-26 00:02:54] [INFO] [monitor] [INFO] 인증 모듈 로드
+[2026-05-26 00:03:54] [INFO] [database] [INFO] 애플리케이션 시작 완료
+[2026-05-26 00:04:54] [DEBUG] [api] [INFO] 스케줄러 시작
+[2026-05-26 00:05:54] [WARNING] [worker] [WARNING] 메모리 사용량 65%
+[2026-05-26 00:06:54] [DEBUG] [scheduler] [INFO] 캐시 초기화
+[2026-05-26 00:07:54] [INFO] [database] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-26 00:08:54] [INFO] [worker] [INFO] 대기 중...
+[2026-05-26 00:09:54] [ERROR] [cache] [INFO] 데이터베이스 연결 성공
+[2026-05-26 00:10:54] [ERROR] [database] [INFO] 대기 중...
+[2026-05-26 00:11:54] [WARNING] [worker] [DEBUG] 연결 문자열: postgresql://localhost:5432/app_db
+[2026-05-26 00:12:54] [DEBUG] [cache] [DEBUG] JWT 토큰 검증 활성화
+[2026-05-26 00:13:54] [WARNING] [api] [WARNING] 메모리 사용량 65%
+[2026-05-26 00:14:54] [ERROR] [scheduler] [INFO] 사용자 1000명 로드 완료
+[2026-05-26 00:15:54] [ERROR] [worker] [INFO] 인증 모듈 로드
+[2026-05-26 00:16:54] [INFO] [storage] [WARNING] API 응답 시간 지연 감지 (2500ms)
+[2026-05-26 00:17:54] [WARNING] [auth] [INFO] 모니터링 시스템 시작
+[2026-05-26 00:18:54] [WARNING] [scheduler] [DEBUG] 요청 수신: GET /api/users
+[2026-05-26 00:19:54] [WARNING] [api] [INFO] Redis 캐시 준비 완료
+[2026-05-26 00:20:54] [DEBUG] [monitor] [DEBUG] 정기 작업 등록: 매시간 리포트 생성
+[2026-05-26 00:21:54] [WARNING] [cache] [DEBUG] 메모리 사용량: 256MB
+[2026-05-26 00:22:54] [INFO] [worker] [DEBUG] 메모리 사용량: 256MB
+[2026-05-26 00:23:54] [WARNING] [worker] [INFO] 사용자 1000명 로드 완료
+[2026-05-26 00:24:54] [WARNING] [auth] [DEBUG] JWT 토큰 검증 활성화
+[2026-05-26 00:25:54] [ERROR] [worker] [DEBUG] Redis 연결 확인
+[2026-05-26 00:26:54] [ERROR] [monitor] [INFO] 라우터 등록: /api/posts
+[2026-05-26 00:27:54] [WARNING] [storage] [DEBUG] Redis 연결 확인
+[2026-05-26 00:28:54] [ERROR] [monitor] [DEBUG] 정기 작업 등록: 매시간 리포트 생성
+[2026-05-26 00:29:54] [DEBUG] [auth] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-26 00:30:54] [WARNING] [storage] [DEBUG] Express 미들웨어 로드
+[2026-05-26 00:31:54] [ERROR] [worker] [DEBUG] 정기 작업 등록: 매일 자정 백업
+[2026-05-26 00:32:54] [WARNING] [storage] [DEBUG] 정기 작업 등록: 매일 자정 백업
+[2026-05-26 00:33:54] [WARNING] [database] [INFO] 시스템 시작
+[2026-05-26 00:34:54] [ERROR] [storage] [INFO] 시스템 시작
+[2026-05-26 00:35:54] [ERROR] [cache] [DEBUG] 정기 작업 등록: 매시간 리포트 생성
+[2026-05-26 00:36:54] [DEBUG] [monitor] [DEBUG] 쿼리 실행: SELECT * FROM users LIMIT 100
+[2026-05-26 00:37:54] [ERROR] [database] [WARNING] API 응답 시간 지연 감지 (2500ms)
+[2026-05-26 00:38:54] [WARNING] [monitor] [WARNING] 메모리 사용량 65%
+[2026-05-26 00:39:54] [DEBUG] [auth] [INFO] 애플리케이션 시작 완료
+[2026-05-26 00:40:54] [WARNING] [cache] [DEBUG] 요청 로깅 미들웨어 활성화
+[2026-05-26 00:41:54] [DEBUG] [worker] [DEBUG] 설정 로드: config.json
+[2026-05-26 00:42:54] [INFO] [database] [INFO] 데이터베이스 연결 성공
+[2026-05-26 00:43:54] [DEBUG] [auth] [INFO] 사용자 1000명 로드 완료
+[2026-05-26 00:44:54] [DEBUG] [api] [DEBUG] 웹 서버 포트 3000 바인딩
+[2026-05-26 00:45:54] [INFO] [storage] [INFO] 대기 중...
+[2026-05-26 00:46:54] [ERROR] [monitor] [INFO] 라우터 등록: /api/comments
+[2026-05-26 00:47:54] [ERROR] [cache] [INFO] 스케줄러 시작
+[2026-05-26 00:48:54] [WARNING] [api] [DEBUG] 요청 로깅 미들웨어 활성화
+[2026-05-26 00:49:54] [INFO] [auth] [INFO] 인증 모듈 로드
+[2026-05-26 00:50:54] [WARNING] [scheduler] [INFO] 캐시 초기화
+[2026-05-26 00:51:54] [INFO] [api] [INFO] 애플리케이션 시작 완료
+[2026-05-26 00:52:54] [DEBUG] [database] [DEBUG] 웹 서버 포트 3000 바인딩
+[2026-05-26 00:53:54] [DEBUG] [database] [INFO] Redis 캐시 준비 완료
+[2026-05-26 00:54:54] [WARNING] [cache] [DEBUG] Express 미들웨어 로드
+[2026-05-26 00:55:54] [DEBUG] [storage] [INFO] 캐시 초기화
+[2026-05-26 00:56:54] [ERROR] [scheduler] [DEBUG] Redis 연결 확인
+[2026-05-26 00:57:54] [DEBUG] [storage] [INFO] Redis 캐시 준비 완료
+[2026-05-26 00:58:54] [ERROR] [worker] [DEBUG] 정기 작업 등록: 매시간 리포트 생성
+[2026-05-26 00:59:54] [INFO] [storage] [DEBUG] 쿼리 실행: SELECT * FROM users LIMIT 100
+[2026-05-26 01:00:54] [DEBUG] [storage] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-26 01:01:54] [INFO] [api] [INFO] 데이터베이스 연결 성공
+[2026-05-26 01:02:54] [WARNING] [worker] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-26 01:03:54] [DEBUG] [cache] [INFO] 대기 중...
+[2026-05-26 01:04:54] [DEBUG] [database] [INFO] 대기 중...
+[2026-05-26 01:05:54] [DEBUG] [worker] [INFO] 스케줄러 시작
+[2026-05-26 01:06:54] [DEBUG] [worker] [INFO] 라우터 등록: /api/posts
+[2026-05-26 01:07:54] [INFO] [scheduler] [INFO] 사용자 1000명 로드 완료
+[2026-05-26 01:08:54] [INFO] [scheduler] [INFO] 인증 모듈 로드
+[2026-05-26 01:09:54] [ERROR] [worker] [DEBUG] 설정 로드: config.json
+[2026-05-26 01:10:54] [WARNING] [monitor] [INFO] Redis 캐시 준비 완료
+[2026-05-26 01:11:54] [ERROR] [auth] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-26 01:12:54] [DEBUG] [monitor] [WARNING] API 응답 시간 지연 감지 (2500ms)
+[2026-05-26 01:13:54] [ERROR] [cache] [INFO] 데이터베이스 연결 성공
+[2026-05-26 01:14:54] [WARNING] [api] [INFO] Redis 캐시 준비 완료
+[2026-05-26 01:15:54] [DEBUG] [storage] [DEBUG] 정기 작업 등록: 매시간 리포트 생성
+[2026-05-26 01:16:54] [DEBUG] [cache] [DEBUG] 정기 작업 등록: 매일 자정 백업
+[2026-05-26 01:17:54] [WARNING] [scheduler] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-26 01:18:54] [DEBUG] [scheduler] [DEBUG] 정기 작업 등록: 매일 자정 백업
+[2026-05-26 01:19:54] [ERROR] [monitor] [WARNING] API 응답 시간 지연 감지 (2500ms)
+[2026-05-26 01:20:54] [INFO] [api] [DEBUG] Express 미들웨어 로드
+[2026-05-26 01:21:54] [INFO] [cache] [DEBUG] 설정 로드: config.json
+[2026-05-26 01:22:54] [DEBUG] [worker] [INFO] 대기 중...
+[2026-05-26 01:23:54] [DEBUG] [auth] [INFO] 시스템 시작
+[2026-05-26 01:24:54] [ERROR] [storage] [INFO] 스케줄러 시작
+[2026-05-26 01:25:54] [WARNING] [storage] [INFO] 웹 서버 시작
+[2026-05-26 01:26:54] [ERROR] [database] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-26 01:27:54] [DEBUG] [database] [DEBUG] 정기 작업 등록: 매일 자정 백업
+[2026-05-26 01:28:54] [DEBUG] [worker] [DEBUG] 요청 로깅 미들웨어 활성화
+[2026-05-26 01:29:54] [WARNING] [scheduler] [INFO] 모니터링 시스템 시작
+[2026-05-26 01:30:54] [DEBUG] [auth] [INFO] 모니터링 시스템 시작
+[2026-05-26 01:31:54] [DEBUG] [auth] [INFO] 애플리케이션 시작 완료
+[2026-05-26 01:32:54] [INFO] [storage] [DEBUG] Redis 연결 확인
+[2026-05-26 01:33:54] [ERROR] [api] [WARNING] API 응답 시간 지연 감지 (2500ms)
+[2026-05-26 01:34:54] [WARNING] [monitor] [WARNING] API 응답 시간 지연 감지 (2500ms)
+[2026-05-26 01:35:54] [ERROR] [auth] [DEBUG] 메모리 사용량: 256MB
+[2026-05-26 01:36:54] [INFO] [database] [DEBUG] 정기 작업 등록: 매시간 리포트 생성
+[2026-05-26 01:37:54] [WARNING] [api] [INFO] 웹 서버 시작
+[2026-05-26 01:38:54] [DEBUG] [cache] [DEBUG] 웹 서버 포트 3000 바인딩
+[2026-05-26 01:39:54] [ERROR] [api] [INFO] 라우터 등록: /api/comments
+[2026-05-26 01:40:54] [INFO] [auth] [INFO] 데이터베이스 연결
+[2026-05-26 01:41:54] [DEBUG] [storage] [DEBUG] 설정 로드: config.json
+[2026-05-26 01:42:54] [ERROR] [cache] [DEBUG] Express 미들웨어 로드
+[2026-05-26 01:43:54] [WARNING] [cache] [INFO] 라우터 등록: /api/comments
+[2026-05-26 01:44:54] [DEBUG] [cache] [INFO] 인증 모듈 로드
+[2026-05-26 01:45:54] [INFO] [api] [INFO] 라우터 등록: /api/comments
+[2026-05-26 01:46:54] [WARNING] [auth] [DEBUG] 설정 로드: config.json
+[2026-05-26 01:47:54] [WARNING] [worker] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-26 01:48:54] [WARNING] [api] [INFO] 데이터베이스 연결
+[2026-05-26 01:49:54] [WARNING] [auth] [INFO] 라우터 등록: /api/posts
+[2026-05-26 01:50:54] [DEBUG] [api] [DEBUG] Redis 연결 확인
+[2026-05-26 01:51:54] [ERROR] [api] [DEBUG] 요청 로깅 미들웨어 활성화
+[2026-05-26 01:52:54] [DEBUG] [auth] [DEBUG] 쿼리 실행: SELECT * FROM users LIMIT 100
+[2026-05-26 01:53:54] [WARNING] [api] [INFO] 웹 서버 시작
+[2026-05-26 01:54:54] [DEBUG] [storage] [DEBUG] 메모리 사용량: 256MB
+[2026-05-26 01:55:54] [DEBUG] [auth] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-26 01:56:54] [DEBUG] [database] [INFO] 대기 중...
+[2026-05-26 01:57:54] [INFO] [storage] [DEBUG] Redis 연결 확인
+[2026-05-26 01:58:54] [WARNING] [storage] [INFO] 스케줄러 시작
+[2026-05-26 01:59:54] [ERROR] [auth] [DEBUG] 쿼리 실행: SELECT * FROM users LIMIT 100
+[2026-05-26 02:00:54] [INFO] [storage] [DEBUG] JWT 토큰 검증 활성화
+[2026-05-26 02:01:54] [WARNING] [worker] [DEBUG] 메모리 사용량: 256MB
+[2026-05-26 02:02:54] [ERROR] [database] [DEBUG] Redis 연결 확인
+[2026-05-26 02:03:54] [WARNING] [database] [INFO] 데이터베이스 연결 성공
+[2026-05-26 02:04:54] [WARNING] [database] [WARNING] API 응답 시간 지연 감지 (2500ms)
+[2026-05-26 02:05:54] [ERROR] [storage] [INFO] 라우터 등록: /api/posts
+[2026-05-26 02:06:54] [DEBUG] [monitor] [INFO] Redis 캐시 준비 완료
+[2026-05-26 02:07:54] [ERROR] [database] [WARNING] 메모리 사용량 65%
+[2026-05-26 02:08:54] [INFO] [scheduler] [INFO] 스케줄러 시작
+[2026-05-26 02:09:54] [INFO] [database] [INFO] 애플리케이션 시작 완료
+[2026-05-26 02:10:54] [ERROR] [cache] [INFO] 애플리케이션 시작 완료
+[2026-05-26 02:11:54] [DEBUG] [monitor] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-26 02:12:54] [INFO] [cache] [DEBUG] 연결 문자열: postgresql://localhost:5432/app_db
+[2026-05-26 02:13:54] [ERROR] [auth] [INFO] 모니터링 시스템 시작
+[2026-05-26 02:14:54] [ERROR] [worker] [INFO] 모니터링 시스템 시작
+[2026-05-26 02:15:54] [DEBUG] [database] [DEBUG] 쿼리 실행: SELECT * FROM users LIMIT 100
+[2026-05-26 02:16:54] [DEBUG] [monitor] [DEBUG] 메모리 사용량: 256MB
+[2026-05-26 02:17:54] [DEBUG] [api] [INFO] 인증 모듈 로드
+[2026-05-26 02:18:54] [INFO] [worker] [DEBUG] 메모리 사용량: 256MB
+[2026-05-26 02:19:54] [WARNING] [worker] [INFO] 데이터베이스 연결 성공
+[2026-05-26 02:20:54] [ERROR] [scheduler] [INFO] 대기 중...
+[2026-05-26 02:21:54] [ERROR] [worker] [INFO] 데이터베이스 연결
+[2026-05-26 02:22:54] [ERROR] [api] [INFO] 데이터베이스 연결 성공
+[2026-05-26 02:23:54] [ERROR] [auth] [DEBUG] 연결 문자열: postgresql://localhost:5432/app_db
+[2026-05-26 02:24:54] [INFO] [auth] [DEBUG] 웹 서버 포트 3000 바인딩
+[2026-05-26 02:25:54] [WARNING] [monitor] [DEBUG] Redis 연결 확인
+[2026-05-26 02:26:54] [ERROR] [auth] [WARNING] API 응답 시간 지연 감지 (2500ms)
+[2026-05-26 02:27:54] [ERROR] [storage] [DEBUG] 메모리 사용량: 256MB
+[2026-05-26 02:28:54] [INFO] [api] [INFO] 라우터 등록: /api/users
+[2026-05-26 02:29:54] [WARNING] [worker] [INFO] 사용자 1000명 로드 완료
+[2026-05-26 02:30:54] [ERROR] [worker] [DEBUG] Express 미들웨어 로드
+[2026-05-26 02:31:54] [INFO] [worker] [INFO] 애플리케이션 시작 완료
+[2026-05-26 02:32:54] [ERROR] [database] [DEBUG] 설정 로드: config.json
+[2026-05-26 02:33:54] [INFO] [scheduler] [INFO] 라우터 등록: /api/users
+[2026-05-26 02:34:54] [INFO] [scheduler] [INFO] 웹 서버 시작
+[2026-05-26 02:35:54] [WARNING] [scheduler] [DEBUG] Redis 연결 확인
+[2026-05-26 02:36:54] [INFO] [storage] [INFO] 모니터링 시스템 시작
+[2026-05-26 02:37:54] [DEBUG] [cache] [INFO] 시스템 시작
+[2026-05-26 02:38:54] [WARNING] [cache] [INFO] 라우터 등록: /api/comments
+[2026-05-26 02:39:54] [ERROR] [storage] [INFO] Redis 캐시 준비 완료
+[2026-05-26 02:40:54] [WARNING] [monitor] [DEBUG] 쿼리 실행: SELECT * FROM users LIMIT 100
+[2026-05-26 02:41:54] [ERROR] [cache] [INFO] 라우터 등록: /api/users
+[2026-05-26 02:42:54] [ERROR] [worker] [INFO] 라우터 등록: /api/users
+[2026-05-26 02:43:54] [ERROR] [api] [INFO] 스케줄러 시작
+[2026-05-26 02:44:54] [DEBUG] [monitor] [DEBUG] Redis 연결 확인
+[2026-05-26 02:45:54] [INFO] [storage] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-26 02:46:54] [INFO] [scheduler] [WARNING] 메모리 사용량 65%
+[2026-05-26 02:47:54] [DEBUG] [worker] [DEBUG] 연결 문자열: postgresql://localhost:5432/app_db
+[2026-05-26 02:48:54] [ERROR] [api] [DEBUG] JWT 토큰 검증 활성화
+[2026-05-26 02:49:54] [WARNING] [cache] [INFO] 라우터 등록: /api/users
+[2026-05-26 02:50:54] [ERROR] [monitor] [DEBUG] 설정 로드: config.json
+[2026-05-26 02:51:54] [ERROR] [auth] [INFO] 애플리케이션 시작 완료
+[2026-05-26 02:52:54] [ERROR] [scheduler] [INFO] 캐시 초기화
+[2026-05-26 02:53:54] [DEBUG] [auth] [INFO] 라우터 등록: /api/users
+[2026-05-26 02:54:54] [INFO] [cache] [DEBUG] JWT 토큰 검증 활성화
+[2026-05-26 02:55:54] [WARNING] [cache] [WARNING] 메모리 사용량 65%
+[2026-05-26 02:56:54] [ERROR] [scheduler] [INFO] 인증 모듈 로드
+[2026-05-26 02:57:54] [ERROR] [worker] [INFO] 웹 서버 시작
+[2026-05-26 02:58:54] [DEBUG] [cache] [DEBUG] 설정 로드: config.json
+[2026-05-26 02:59:54] [ERROR] [database] [INFO] 애플리케이션 시작 완료
+[2026-05-26 03:00:54] [WARNING] [storage] [DEBUG] 정기 작업 등록: 매시간 리포트 생성
+[2026-05-26 03:01:54] [WARNING] [cache] [DEBUG] 설정 로드: config.json
+[2026-05-26 03:02:54] [DEBUG] [monitor] [INFO] 데이터베이스 연결 성공
+[2026-05-26 03:03:54] [ERROR] [api] [INFO] Redis 캐시 준비 완료
+[2026-05-26 03:04:54] [DEBUG] [database] [INFO] 사용자 1000명 로드 완료
+[2026-05-26 03:05:54] [ERROR] [auth] [INFO] 라우터 등록: /api/posts
+[2026-05-26 03:06:54] [INFO] [worker] [INFO] 라우터 등록: /api/posts
+[2026-05-26 03:07:54] [ERROR] [database] [INFO] 인증 모듈 로드
+[2026-05-26 03:08:54] [WARNING] [storage] [DEBUG] 메모리 사용량: 256MB
+[2026-05-26 03:09:54] [INFO] [auth] [DEBUG] 연결 문자열: postgresql://localhost:5432/app_db
+[2026-05-26 03:10:54] [WARNING] [cache] [INFO] 시스템 시작
+[2026-05-26 03:11:54] [INFO] [auth] [INFO] 스케줄러 시작
+[2026-05-26 03:12:54] [INFO] [scheduler] [DEBUG] 정기 작업 등록: 매시간 리포트 생성
+[2026-05-26 03:13:54] [DEBUG] [scheduler] [DEBUG] 정기 작업 등록: 매시간 리포트 생성
+[2026-05-26 03:14:54] [WARNING] [worker] [INFO] 모니터링 시스템 시작
+[2026-05-26 03:15:54] [WARNING] [auth] [DEBUG] JWT 토큰 검증 활성화
+[2026-05-26 03:16:54] [INFO] [api] [DEBUG] 정기 작업 등록: 매일 자정 백업
+[2026-05-26 03:17:54] [DEBUG] [auth] [INFO] 인증 모듈 로드
+[2026-05-26 03:18:54] [INFO] [auth] [INFO] Redis 캐시 준비 완료
+[2026-05-26 03:19:54] [ERROR] [monitor] [DEBUG] JWT 토큰 검증 활성화
+[2026-05-26 03:20:54] [WARNING] [auth] [WARNING] API 응답 시간 지연 감지 (2500ms)
+[2026-05-26 03:21:54] [ERROR] [cache] [DEBUG] 쿼리 실행: SELECT * FROM users LIMIT 100
+[2026-05-26 03:22:54] [ERROR] [storage] [INFO] 캐시 초기화
+[2026-05-26 03:23:54] [ERROR] [worker] [DEBUG] JWT 토큰 검증 활성화
+[2026-05-26 03:24:54] [ERROR] [monitor] [INFO] 웹 서버 시작
+[2026-05-26 03:25:54] [WARNING] [storage] [INFO] 시스템 시작
+[2026-05-26 03:26:54] [DEBUG] [scheduler] [INFO] 웹 서버 시작
+[2026-05-26 03:27:54] [INFO] [api] [INFO] 라우터 등록: /api/users
+[2026-05-26 03:28:54] [ERROR] [scheduler] [INFO] 데이터베이스 연결
+[2026-05-26 03:29:54] [ERROR] [storage] [INFO] 시스템 시작
+[2026-05-26 03:30:54] [DEBUG] [cache] [INFO] 인증 모듈 로드
+[2026-05-26 03:31:54] [WARNING] [storage] [INFO] 라우터 등록: /api/posts
+[2026-05-26 03:32:54] [WARNING] [monitor] [INFO] 애플리케이션 시작 완료
+[2026-05-26 03:33:54] [ERROR] [storage] [DEBUG] 웹 서버 포트 3000 바인딩
+[2026-05-26 03:34:54] [WARNING] [database] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-26 03:35:54] [WARNING] [cache] [INFO] 인증 모듈 로드
+[2026-05-26 03:36:54] [INFO] [monitor] [INFO] 스케줄러 시작
+[2026-05-26 03:37:54] [INFO] [storage] [DEBUG] 쿼리 실행: SELECT * FROM users LIMIT 100
+[2026-05-26 03:38:54] [DEBUG] [auth] [DEBUG] 웹 서버 포트 3000 바인딩
+[2026-05-26 03:39:54] [ERROR] [scheduler] [DEBUG] Redis 연결 확인
+[2026-05-26 03:40:54] [DEBUG] [worker] [INFO] 애플리케이션 시작 완료
+[2026-05-26 03:41:54] [DEBUG] [monitor] [DEBUG] Express 미들웨어 로드
+[2026-05-26 03:42:54] [WARNING] [monitor] [DEBUG] 정기 작업 등록: 매일 자정 백업
+[2026-05-26 03:43:54] [WARNING] [scheduler] [INFO] 캐시 초기화
+[2026-05-26 03:44:54] [ERROR] [api] [DEBUG] 웹 서버 포트 3000 바인딩
+[2026-05-26 03:45:54] [DEBUG] [worker] [INFO] 캐시 초기화
+[2026-05-26 03:46:54] [INFO] [database] [INFO] 캐시 초기화
+[2026-05-26 03:47:54] [WARNING] [api] [INFO] 스케줄러 시작
+[2026-05-26 03:48:54] [INFO] [cache] [INFO] 인증 모듈 로드
+[2026-05-26 03:49:54] [DEBUG] [cache] [WARNING] 메모리 사용량 65%
+[2026-05-26 03:50:54] [DEBUG] [storage] [DEBUG] JWT 토큰 검증 활성화
+[2026-05-26 03:51:54] [INFO] [monitor] [INFO] 라우터 등록: /api/comments
+[2026-05-26 03:52:54] [ERROR] [storage] [INFO] 모니터링 시스템 시작
+[2026-05-26 03:53:54] [WARNING] [api] [DEBUG] Prometheus 메트릭 수집 활성화
+[2026-05-26 03:54:54] [DEBUG] [cache] [DEBUG] 정기 작업 등록: 매일 자정 백업
+[2026-05-26 03:55:54] [INFO] [database] [DEBUG] 요청 로깅 미들웨어 활성화
+[2026-05-26 03:56:54] [WARNING] [auth] [DEBUG] 웹 서버 포트 3000 바인딩
+[2026-05-26 03:57:54] [ERROR] [auth] [INFO] 애플리케이션 시작 완료
+[2026-05-26 03:58:54] [WARNING] [database] [INFO] 라우터 등록: /api/posts
+[2026-05-26 03:59:54] [ERROR] [storage] [INFO] 인증 모듈 로드
+[2026-05-26 04:00:54] [WARNING] [cache] [INFO] 인증 모듈 로드
+[2026-05-26 04:01:54] [WARNING] [scheduler] [DEBUG] 요청 로깅 미들웨어 활성화
+[2026-05-26 04:02:54] [WARNING] [monitor] [DEBUG] Redis 연결 확인
+[2026-05-26 04:03:54] [INFO] [database] [INFO] 사용자 1000명 로드 완료
+[2026-05-26 04:04:54] [DEBUG] [api] [INFO] 애플리케이션 시작 완료
+[2026-05-26 04:05:54] [DEBUG] [cache] [INFO] 라우터 등록: /api/posts
+[2026-05-26 04:06:54] [INFO] [cache] [INFO] 모니터링 시스템 시작
